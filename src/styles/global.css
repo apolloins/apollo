@@ -77,4 +77,17 @@
   .news-body img {
     @apply rounded-lg;
   }
+  .news-body table {
+    @apply w-full text-base border-collapse;
+  }
+  .news-body th,
+  .news-body td {
+    @apply border border-gray-200 px-3 py-2 text-left;
+  }
+  .news-body th {
+    @apply bg-light font-semibold;
+  }
+  .news-body small {
+    @apply block text-sm text-gray-500 mt-8;
+  }
 }
