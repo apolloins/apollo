@@ -121,7 +121,7 @@ For "high-risk" groups such as new immigrants, those without a Quebec driver's l
   If there are any, immediately call 911.</li>
 
   <li><strong>Take photos:</strong><br>
-  Before moving vehicles, photograph the relative positions of vehicles, collision points, license plates, and scene environment.</li>
+  As long as it is safe to do so, before moving vehicles, photograph the relative positions of vehicles, collision points, license plates, and scene environment.</li>
 
   <li><strong>Move to safety:</strong><br>
   Move vehicles to the roadside or other safe location to avoid blocking traffic.</li>
@@ -137,7 +137,9 @@ For "high-risk" groups such as new immigrants, those without a Quebec driver's l
 
   <li><strong>Contact insurance company:</strong><br>
   Report to your insurance company as soon as possible.</li>
-</ol>`
+</ol>
+
+<p><strong>Tip:</strong> Install a dashcam in your car. After an accident, the footage can serve as evidence, especially when fault is disputed.</p>`
       },
       {
         question: "What should I do if the other party flees the scene?",

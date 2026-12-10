@@ -12,7 +12,7 @@ export const constat = {
   sceneTitle: 'Quoi faire sur les lieux',
   scene: [
     { title: 'Assurez la sécurité', text: 'Vérifiez si quelqu’un est blessé. Si c’est le cas, appelez immédiatement le 911.' },
-    { title: 'Prenez des photos', text: 'Avant de déplacer les véhicules, photographiez leur position, les points d’impact, les plaques et les lieux.' },
+    { title: 'Prenez des photos', text: 'Si vous pouvez le faire en toute sécurité, avant de déplacer les véhicules, photographiez leur position, les points d’impact, les plaques et les lieux.' },
     { title: 'Mettez-vous en lieu sûr', text: 'Déplacez les véhicules sur l’accotement ou dans un endroit sûr pour ne pas nuire à la circulation.' },
     { title: 'Échangez vos renseignements', text: 'Échangez les renseignements du permis de conduire, du certificat d’immatriculation et de l’attestation d’assurance, et notez le téléphone de l’autre conducteur.' },
     { title: 'Remplissez le constat amiable', text: 'Remplissez-le avec l’autre conducteur. Même en cas de désaccord, chacun remplit sa partie. Sauf en cas de blessure ou de désaccord sérieux, il n’est généralement pas nécessaire d’attendre la police.' },

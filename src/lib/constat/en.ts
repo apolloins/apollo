@@ -13,7 +13,7 @@ export const constat = {
   sceneTitle: 'What to do at the scene',
   scene: [
     { title: 'Make sure everyone is safe', text: 'Check whether anyone is injured. If so, call 911 immediately.' },
-    { title: 'Take photos', text: 'Before moving the vehicles, photograph their relative positions, the points of impact, the licence plates and the surroundings.' },
+    { title: 'Take photos', text: 'As long as it is safe to do so, before moving the vehicles, photograph their relative positions, the points of impact, the licence plates and the surroundings.' },
     { title: 'Move to a safe spot', text: 'Move the vehicles to the roadside or another safe place so they do not block traffic.' },
     { title: 'Exchange information', text: 'Exchange driver’s licence, vehicle registration and proof of insurance details with the other driver, and note their phone number.' },
     { title: 'Fill in the joint report', text: 'Complete it together with the other driver. Even if you disagree, each of you fills in your own part. Unless someone is injured or there is a serious dispute, you generally do not need to wait for the police.' },

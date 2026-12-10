@@ -121,7 +121,7 @@ export const faqGroups = [
   如有，立即拨打911。</li>
 
   <li><strong>拍照取证：</strong><br>
-  在移动车辆前，对车辆的相对位置、碰撞点、车牌、现场环境进行拍照。</li>
+  在保证安全的前提下，移动车辆前，对车辆的相对位置、碰撞点、车牌、现场环境进行拍照。</li>
 
   <li><strong>移至安全区：</strong><br>
   将车辆移至路边等安全位置，避免阻碍交通。</li>
@@ -137,7 +137,9 @@ export const faqGroups = [
 
   <li><strong>联系保险公司：</strong><br>
   尽快向您的保险公司报案。</li>
-</ol>`
+</ol>
+
+<p><strong>建议：</strong>平时在车上安装行车记录仪（Dashcam）。发生事故时，录像可以作为证据，尤其是在责任有争议时。</p>`
       },
       {
         question: "如果对方肇事逃逸怎么办？",

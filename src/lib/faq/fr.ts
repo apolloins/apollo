@@ -121,7 +121,7 @@ Les avenants de « renonciation à la franchise » ne sont pas très populaires 
   S'il y en a, appeler immédiatement le 911.</li>
 
   <li><strong>Prendre des photos :</strong><br>
-  Avant de déplacer les véhicules, photographier les positions relatives des véhicules, les points d'impact, les plaques d'immatriculation et l'environnement de la scène.</li>
+  Si vous pouvez le faire en toute sécurité, avant de déplacer les véhicules, photographier les positions relatives des véhicules, les points d'impact, les plaques d'immatriculation et l'environnement de la scène.</li>
 
   <li><strong>Se déplacer en sécurité :</strong><br>
   Déplacer les véhicules sur le bord de la route ou dans un autre endroit sûr pour éviter de bloquer la circulation.</li>
@@ -137,7 +137,9 @@ Les avenants de « renonciation à la franchise » ne sont pas très populaires 
 
   <li><strong>Contacter la compagnie d'assurance :</strong><br>
   Signaler à votre compagnie d'assurance dès que possible.</li>
-</ol>`
+</ol>
+
+<p><strong>Conseil :</strong> Installez une caméra de bord (dashcam) dans votre voiture. Après un accident, les images peuvent servir de preuve, surtout lorsque la responsabilité est contestée.</p>`
       },
       {
         question: "Que dois-je faire si l'autre partie fuit la scène?",
