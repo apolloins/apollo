@@ -75,9 +75,16 @@ Désigne généralement l'assurance responsabilité civile plus la couverture de
         question: "Après une collision de véhicules, quelle compagnie d'assurance paie?",
         answer: `<p>Au Québec, le principe d'« Indemnisation Directe » s'applique.</p>
 
-<p>Peu importe qui est responsable, les dommages à votre véhicule sont couverts par votre propre compagnie d'assurance.<br>
-Les compagnies d'assurance règlent entre elles en fonction de la détermination de la responsabilité.<br>
-Cela simplifie le processus - vous n'avez pas besoin de traiter directement avec la compagnie d'assurance de l'autre partie.</p>`
+<p>Peu importe qui est responsable, chaque compagnie d'assurance indemnise ses propres clients : les dommages à votre véhicule sont couverts par votre propre compagnie d'assurance.<br>
+Cela simplifie le processus - vous n'avez pas besoin de traiter directement avec la compagnie d'assurance de l'autre partie.</p>
+
+<p>La responsabilité est déterminée par l'expert en sinistres de la compagnie d'assurance :</p>
+
+<ul class="ml-6 space-y-2">
+  <li>Si un Constat à l'amiable a été rempli, la responsabilité est établie d'après ce constat.</li>
+  <li>Sans constat, elle est établie d'après le numéro de rapport de police délivré par la police.</li>
+  <li>Si ces informations manquent, l'expert en sinistres doit communiquer avec l'autre conducteur pour confirmer ce qui s'est réellement passé.</li>
+</ul>`
       },
       {
         question: "Si je n'ai qu'une assurance « Unilatérale » (Responsabilité civile), les dommages à mon véhicule seront-ils couverts?",

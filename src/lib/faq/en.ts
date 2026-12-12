@@ -75,9 +75,16 @@ Usually refers to having Third-Party Liability insurance plus coverage for your 
         question: "After a vehicle collision, which insurance company pays?",
         answer: `<p>In Quebec, the "Direct Compensation" principle applies.</p>
 
-<p>Regardless of who is at fault, your vehicle damage is covered by your own insurance company.<br>
-Insurance companies will settle internally based on fault determination.<br>
-This simplifies the process - you don't need to deal directly with the other party's insurance company.</p>`
+<p>Regardless of who is at fault, each insurance company pays its own clients: your vehicle damage is covered by your own insurance company.<br>
+This simplifies the process - you don't need to deal directly with the other party's insurance company.</p>
+
+<p>Fault is determined by the insurance company's claims adjuster:</p>
+
+<ul class="ml-6 space-y-2">
+  <li>If a Joint Report (Constat à l'amiable) was filled out, fault is based on that report.</li>
+  <li>If there is no joint report, fault is based on the police report number issued by the police.</li>
+  <li>If this information is missing, the claims adjuster needs to contact the other driver to confirm what actually happened.</li>
+</ul>`
       },
       {
         question: "If I only have \"One-Way\" (Third-Party Liability) insurance, will my vehicle damage be covered?",
