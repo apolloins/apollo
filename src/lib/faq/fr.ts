@@ -292,7 +292,7 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
   <li>Deux accidents ou plus en un an.</li>
 </ol>
 
-<p>Si vous avez deux accidents avec responsabilité en un an, la compagnie d'assurance refusera très probablement de renouveler votre police, ce qui affectera gravement votre dossier de crédit et vos futures demandes d'assurance.</p>`
+<p>Si vous avez deux accidents avec responsabilité en un an, la compagnie d'assurance refusera très probablement de renouveler votre police, ce qui affectera gravement vos futures demandes d'assurance.</p>`
       },
       {
         question: "Quels facteurs affectent significativement les primes?",

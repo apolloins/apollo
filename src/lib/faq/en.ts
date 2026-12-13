@@ -292,7 +292,7 @@ Every registered vehicle on the road must have insurance.</p>
   <li>Two or more accidents within one year.</li>
 </ol>
 
-<p>If you have two at-fault accidents within one year, the insurance company will very likely refuse to renew your policy, which will seriously affect your credit record and future insurance applications.</p>`
+<p>If you have two at-fault accidents within one year, the insurance company will very likely refuse to renew your policy, which will seriously affect your future insurance applications.</p>`
       },
       {
         question: "What factors significantly affect premiums?",
