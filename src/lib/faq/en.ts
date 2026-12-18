@@ -65,6 +65,24 @@ Usually refers to having Third-Party Liability insurance plus coverage for your 
         answer: `<p>This is an additional endorsement (Endorsement 43) that must be purchased separately.</p>
 
 <p>If your new car is totaled (stolen or written off) during the policy period, the insurance company will pay for a replacement new vehicle of the same model, rather than paying the depreciated market value.</p>`
+      },
+      {
+        question: "What are the policy, the proof of insurance and the bill?",
+        answer: `<p>Three insurance documents are often confused in Quebec:</p>
+
+<ol class="ml-6 space-y-2">
+  <li><strong>Policy:</strong><br>
+  The complete insurance contract. It sets out the insured vehicle, the owner and the listed drivers, and the scope of coverage and deductibles.<br>
+  The owner's name should match the vehicle registration. The owner and the driver are not the same thing: the drivers are listed in the contents of the policy.</li>
+
+  <li><strong>Proof of insurance:</strong><br>
+  Shows that the vehicle is insured for the current period. It should be carried in the vehicle while driving.</li>
+
+  <li><strong>Bill:</strong><br>
+  Shows how much is due for this payment period, and when it is due.</li>
+</ol>
+
+<p>To know what is covered, read the policy. A document you do not understand can be shown to your broker.</p>`
       }
     ]
   },

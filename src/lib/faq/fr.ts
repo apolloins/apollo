@@ -65,6 +65,24 @@ Désigne généralement l'assurance responsabilité civile plus la couverture de
         answer: `<p>C'est un avenant supplémentaire (Avenant 43) qui doit être acheté séparément.</p>
 
 <p>Si votre voiture neuve est totalisée (volée ou radiée) pendant la période de la police, la compagnie d'assurance paiera pour un véhicule neuf de remplacement du même modèle, plutôt que de payer la valeur marchande dépréciée.</p>`
+      },
+      {
+        question: "Quelle est la différence entre la police, la preuve d'assurance et la facture ?",
+        answer: `<p>Trois documents d'assurance sont souvent confondus au Québec :</p>
+
+<ol class="ml-6 space-y-2">
+  <li><strong>La police :</strong><br>
+  Le contrat d'assurance complet. Elle indique le véhicule assuré, le propriétaire et les conducteurs inscrits, ainsi que l'étendue de la protection et les franchises.<br>
+  Le nom du propriétaire doit correspondre à celui de l'immatriculation. Le propriétaire et le conducteur ne sont pas la même chose : les conducteurs figurent dans le contenu de la police.</li>
+
+  <li><strong>La preuve d'assurance :</strong><br>
+  Elle montre que le véhicule est assuré pour la période en cours. Elle doit être gardée dans le véhicule pendant la conduite.</li>
+
+  <li><strong>La facture :</strong><br>
+  Elle indique le montant à payer pour cette période de paiement et la date limite.</li>
+</ol>
+
+<p>Pour savoir ce qui est couvert, il faut lire la police. Un document difficile à comprendre peut être montré à votre courtier.</p>`
       }
     ]
   },

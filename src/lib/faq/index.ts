@@ -12,7 +12,7 @@ export type Lang = 'zh' | 'zh-hant' | 'en' | 'fr';
 // them; append new questions at the end of their group in all four files and
 // insert the slug at the matching position here.
 const SLUGS: string[][] = [
-  ['quebec-auto-insurance-structure', 'liability-only-vs-full-coverage', 'main-and-additional-coverages', 'replacement-cost-endorsement'],
+  ['quebec-auto-insurance-structure', 'liability-only-vs-full-coverage', 'main-and-additional-coverages', 'replacement-cost-endorsement', 'insurance-documents'],
   ['which-insurer-pays-after-collision', 'liability-only-own-vehicle-damage', 'how-deductibles-work'],
   ['minor-accident-first-steps', 'hit-and-run', 'choosing-a-repair-shop'],
   ['who-to-list-as-driver', 'lending-your-car', 'rental-car-insurance', 'accident-between-spouses'],
