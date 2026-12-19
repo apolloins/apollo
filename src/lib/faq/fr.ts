@@ -363,6 +363,18 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
 </ul>
 
 <p>En cas de changement, avisez votre courtier sans tarder.</p>`
+      },
+      {
+        question: "Comment payer ma prime?",
+        answer: `<p>Il y a trois façons courantes de payer votre prime :</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Paiement de facture par services bancaires en ligne :</strong> en général, vous ajoutez l'assureur comme fournisseur et entrez votre numéro de police selon les instructions;</li>
+  <li><strong>Le site Web ou l'application mobile de l'assureur :</strong> vous pouvez y payer directement;</li>
+  <li><strong>Prélèvements automatiques :</strong> vous fournissez les renseignements de votre carte de crédit ou un chèque annulé, et l'assureur prélève chaque paiement selon l'échéancier.</li>
+</ul>
+
+<p>Les options ne sont pas les mêmes chez tous les assureurs; votre courtier peut vous dire lesquelles s'appliquent à votre police.</p>`
       }
     ]
   }

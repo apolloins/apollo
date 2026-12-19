@@ -17,7 +17,7 @@ const SLUGS: string[][] = [
   ['minor-accident-first-steps', 'hit-and-run', 'choosing-a-repair-shop'],
   ['who-to-list-as-driver', 'lending-your-car', 'rental-car-insurance', 'accident-between-spouses'],
   ['impaired-driving-accident', 'claim-denial-reasons', 'refused-by-insurers', 'dashcam', 'insuring-only-one-of-several-cars', 'accident-at-dealership-or-garage', 'ontario-plated-car-in-quebec'],
-  ['claims-and-premium', 'premium-factors', 'lowering-your-premium', 'renewal-changes']
+  ['claims-and-premium', 'premium-factors', 'lowering-your-premium', 'renewal-changes', 'how-to-pay-premium']
 ];
 
 const content = { zh, 'zh-hant': zhHant, en, fr };

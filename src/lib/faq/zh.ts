@@ -363,6 +363,18 @@ export const faqGroups = [
 </ul>
 
 <p>有变化，就要主动告诉经纪人。</p>`
+      },
+      {
+        question: "保费怎么交？",
+        answer: `<p>交保费的方式，常见的有三种：</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>网上银行账单付款：</strong>一般在网银里找到保险公司，按提示输入保单号就可以；</li>
+  <li><strong>保险公司的网站或手机App：</strong>可以直接在上面付款；</li>
+  <li><strong>自动扣款：</strong>提供信用卡信息，或者支票样本（void cheque），保险公司会按期扣款。</li>
+</ul>
+
+<p>各家保险公司提供的方式不完全一样，具体可以问您的经纪人。</p>`
       }
     ]
   }

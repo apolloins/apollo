@@ -363,6 +363,18 @@ export const faqGroups = [
 </ul>
 
 <p>有變化，就要主動告訴經紀人。</p>`
+      },
+      {
+        question: "保費怎麼交？",
+        answer: `<p>交保費的方式，常見的有三種：</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>網上銀行賬單付款：</strong>一般在網銀裡找到保險公司，按提示輸入保單號就可以；</li>
+  <li><strong>保險公司的網站或手機App：</strong>可以直接在上面付款；</li>
+  <li><strong>自動扣款：</strong>提供信用卡信息，或者支票樣本（void cheque），保險公司會按期扣款。</li>
+</ul>
+
+<p>各家保險公司提供的方式不完全一樣，具體可以問您的經紀人。</p>`
       }
     ]
   }

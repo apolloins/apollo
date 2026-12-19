@@ -363,6 +363,18 @@ Every registered vehicle on the road must have insurance.</p>
 </ul>
 
 <p>If anything changes, tell your broker promptly.</p>`
+      },
+      {
+        question: "How do I pay my premium?",
+        answer: `<p>There are three common ways to pay your premium:</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Bill payment through online banking:</strong> usually you find the insurer in your online banking and enter your policy number as prompted;</li>
+  <li><strong>The insurer's website or mobile app:</strong> you can pay there directly;</li>
+  <li><strong>Automatic payments:</strong> you provide credit card details or a void cheque, and the insurer collects each payment on schedule.</li>
+</ul>
+
+<p>Not every insurer offers the same options; your broker can tell you which ones apply to your policy.</p>`
       }
     ]
   }
