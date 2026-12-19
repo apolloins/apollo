@@ -83,6 +83,26 @@ Usually refers to having Third-Party Liability insurance plus coverage for your 
 </ol>
 
 <p>To know what is covered, read the policy. A document you do not understand can be shown to your broker.</p>`
+      },
+      {
+        question: "Changing cars or getting a new one: what does insurance involve?",
+        answer: `<p>When you change cars or get a new one, insurance involves three steps:</p>
+
+<ol class="ml-6 space-y-2">
+  <li><strong>Before you pick up the car:</strong> tell your broker the details of the new car, such as the make, model and VIN, and say whether it is added to your policy or replaces a car. The owner's name must match the vehicle registration.</li>
+  <li><strong>Before the new car goes on the road:</strong> it must already be insured. This is a Quebec requirement, and it applies to every car on the road.</li>
+  <li><strong>When the old car is no longer used:</strong> tell your broker, and cancel it the way your insurer requires.</li>
+</ol>`
+      },
+      {
+        question: "How do I cancel a policy, or remove one car?",
+        answer: `<p>Most car and home insurance policies in Quebec renew automatically. If you want to cancel, you must take the steps yourself.</p>
+
+<ol class="ml-6 space-y-2">
+  <li><strong>Written request:</strong> send a written request that gives the policy number, what is being cancelled and the start date, signed and dated.</li>
+  <li><strong>Removing one car:</strong> this is not cancelling the whole policy. The other cars must stay insured.</li>
+  <li><strong>Before you cancel:</strong> ask your broker what the steps are and on what date the change takes effect.</li>
+</ol>`
       }
     ]
   },
@@ -119,19 +139,11 @@ If you cannot identify the responsible party, having only "One-Way" insurance ty
         question: "How does the deductible work? How should I choose it?",
         answer: `<p>A deductible is the portion you must pay yourself when filing a claim.</p>
 
-<p><strong>Operation:</strong><br>
-Usually applies to Collision and Comprehensive coverage.<br>
-For example, if your Collision deductible is $500 and repair costs are $3,000, you pay $500 and the insurance company pays $2,500.<br>
-If you are 50% at fault, you may need to pay half the deductible ($250).</p>
+<p><strong>How it works:</strong><br>
+The insurance company generally pays the repair cost minus the deductible. The deductible is usually used for Collision and Comprehensive coverage, and it may differ between coverages. The amount written on your policy is your deductible.</p>
 
-<p><strong>Selection:</strong><br>
-Higher deductibles mean lower premiums.</p>
-
-<p><strong>Recommendation:</strong><br>
-For "high-risk" groups such as new immigrants, those without a Quebec driver's license, first-time Quebec insurance buyers, or single males under 25, initially choosing lower deductibles (e.g., $500 for Collision, $250 for Comprehensive) can reduce out-of-pocket expenses when filing claims.</p>
-
-<p><strong>Note:</strong><br>
-"Deductible waiver" endorsements are not very popular in Quebec auto insurance, because even small claims within the deductible amount may cause next year's premium to increase, often making it not worthwhile.</p>`
+<p><strong>Choosing:</strong><br>
+How much to choose depends on your own situation. Ask a licensed broker.</p>`
       }
     ]
   },
@@ -271,9 +283,11 @@ Once you have a refusal-to-renew record, obtaining coverage from other companies
       },
       {
         question: "Are dashcams useful?",
-        answer: `<p>Very useful.</p>
+        answer: `<p>It may be useful.</p>
 
-<p>Especially when there's a dispute about determining accident fault, dashcam footage can serve as strong evidence.</p>`
+<p>When the parties disagree about how an accident happened, dashcam video can help explain what happened. It is one of the reference materials.</p>
+
+<p>Many dashcams automatically overwrite old recordings, so save the video promptly after an accident. Whether to install one is your own decision. If you have questions, ask a licensed broker.</p>`
       },
       {
         question: "If I have 2 or more vehicles, can I insure only one?",
@@ -337,6 +351,18 @@ Every registered vehicle on the road must have insurance.</p>
   <li>Take advantage of multi-policy discounts (e.g., insuring both home and auto with the same company).</li>
   <li>Vehicles with anti-theft measures, parked in secure garages, or in low-risk postal code areas may all qualify for better rates.</li>
 </ul>`
+      },
+      {
+        question: "Which changes must I report to my insurer before renewal?",
+        answer: `<p>Before renewal, the information on your policy must match your real situation. Tell your broker about these changes:</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li>moving or changing address, or a new driver in the household;</li>
+  <li>a change in the distance to work or in the yearly kilometres driven, or modifications to the car;</li>
+  <li>accidents, traffic tickets, or using the car to carry passengers or deliveries for pay.</li>
+</ul>
+
+<p>If anything changes, tell your broker promptly.</p>`
       }
     ]
   }

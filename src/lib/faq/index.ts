@@ -12,12 +12,12 @@ export type Lang = 'zh' | 'zh-hant' | 'en' | 'fr';
 // them; append new questions at the end of their group in all four files and
 // insert the slug at the matching position here.
 const SLUGS: string[][] = [
-  ['quebec-auto-insurance-structure', 'liability-only-vs-full-coverage', 'main-and-additional-coverages', 'replacement-cost-endorsement', 'insurance-documents'],
+  ['quebec-auto-insurance-structure', 'liability-only-vs-full-coverage', 'main-and-additional-coverages', 'replacement-cost-endorsement', 'insurance-documents', 'changing-or-new-car', 'cancel-policy-or-car'],
   ['which-insurer-pays-after-collision', 'liability-only-own-vehicle-damage', 'how-deductibles-work'],
   ['minor-accident-first-steps', 'hit-and-run', 'choosing-a-repair-shop'],
   ['who-to-list-as-driver', 'lending-your-car', 'rental-car-insurance', 'accident-between-spouses'],
   ['impaired-driving-accident', 'claim-denial-reasons', 'refused-by-insurers', 'dashcam', 'insuring-only-one-of-several-cars', 'accident-at-dealership-or-garage', 'ontario-plated-car-in-quebec'],
-  ['claims-and-premium', 'premium-factors', 'lowering-your-premium']
+  ['claims-and-premium', 'premium-factors', 'lowering-your-premium', 'renewal-changes']
 ];
 
 const content = { zh, 'zh-hant': zhHant, en, fr };

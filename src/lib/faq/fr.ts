@@ -83,6 +83,26 @@ Désigne généralement l'assurance responsabilité civile plus la couverture de
 </ol>
 
 <p>Pour savoir ce qui est couvert, il faut lire la police. Un document difficile à comprendre peut être montré à votre courtier.</p>`
+      },
+      {
+        question: "Changer de voiture ou en prendre une neuve : que faut-il faire pour l'assurance?",
+        answer: `<p>Lorsque vous changez de voiture ou en prenez une neuve, l'assurance demande trois étapes :</p>
+
+<ol class="ml-6 space-y-2">
+  <li><strong>Avant de prendre le véhicule :</strong> donnez à votre courtier les renseignements sur la nouvelle voiture, comme la marque, le modèle et le numéro d'identification (NIV), et précisez s'il s'agit d'un ajout ou d'un remplacement. Le nom du propriétaire doit correspondre à celui du certificat d'immatriculation.</li>
+  <li><strong>Avant que la voiture neuve prenne la route :</strong> elle doit déjà être assurée. C'est une exigence du Québec, qui vaut pour chaque véhicule en circulation.</li>
+  <li><strong>Lorsque l'ancienne voiture n'est plus utilisée :</strong> avisez votre courtier et faites annuler l'assurance selon les exigences de votre assureur.</li>
+</ol>`
+      },
+      {
+        question: "Comment annuler une police, ou retirer une voiture?",
+        answer: `<p>Au Québec, la plupart des polices d'assurance auto et habitation se renouvellent automatiquement. Si vous voulez annuler, vous devez faire les démarches vous-même.</p>
+
+<ol class="ml-6 space-y-2">
+  <li><strong>Demande écrite :</strong> envoyez une demande écrite indiquant le numéro de police, ce qui est annulé et la date de début, signée et datée.</li>
+  <li><strong>Retirer une voiture :</strong> cela ne revient pas à annuler toute la police. Les autres voitures doivent rester assurées.</li>
+  <li><strong>Avant d'annuler :</strong> demandez à votre courtier quelles sont les démarches et à quelle date le changement prend effet.</li>
+</ol>`
       }
     ]
   },
@@ -117,21 +137,13 @@ Si vous ne pouvez pas identifier la partie responsable, avoir uniquement une ass
       },
       {
         question: "Comment fonctionne la franchise? Comment la choisir?",
-        answer: `<p>Une franchise est la portion que vous devez payer vous-même lors d'une réclamation.</p>
+        answer: `<p>La franchise est la part que vous devez payer vous-même lors d'une réclamation.</p>
 
 <p><strong>Fonctionnement :</strong><br>
-S'applique généralement à la couverture Collision et Tous Risques.<br>
-Par exemple, si votre franchise Collision est de 500 $ et que les coûts de réparation sont de 3 000 $, vous payez 500 $ et la compagnie d'assurance paie 2 500 $.<br>
-Si vous êtes responsable à 50%, vous devrez peut-être payer la moitié de la franchise (250 $).</p>
+L'assureur paie en général le coût des réparations moins la franchise. La franchise s'applique habituellement aux garanties « collision » et « autres dommages », et peut varier selon la garantie. Le montant inscrit à votre police est votre franchise.</p>
 
-<p><strong>Sélection :</strong><br>
-Des franchises plus élevées signifient des primes plus basses.</p>
-
-<p><strong>Recommandation :</strong><br>
-Pour les groupes « à haut risque » tels que les nouveaux immigrants, ceux sans permis de conduire québécois, les acheteurs d'assurance québécoise pour la première fois, ou les hommes célibataires de moins de 25 ans, choisir initialement des franchises plus basses (par exemple, 500 $ pour Collision, 250 $ pour Tous Risques) peut réduire les dépenses personnelles lors de réclamations.</p>
-
-<p><strong>Note :</strong><br>
-Les avenants de « renonciation à la franchise » ne sont pas très populaires dans l'assurance automobile québécoise, car même les petites réclamations dans le montant de la franchise peuvent entraîner une augmentation de la prime l'année suivante, ce qui n'en vaut souvent pas la peine.</p>`
+<p><strong>Choix :</strong><br>
+Le montant à choisir dépend de votre situation. Consultez un courtier certifié.</p>`
       }
     ]
   },
@@ -271,9 +283,11 @@ Une fois que vous avez un dossier de refus de renouvellement, obtenir une couver
       },
       {
         question: "Les caméras embarquées sont-elles utiles?",
-        answer: `<p>Très utiles.</p>
+        answer: `<p>Elle peut être utile.</p>
 
-<p>Surtout lorsqu'il y a un différend sur la détermination de la responsabilité de l'accident, les images de la caméra embarquée peuvent servir de preuve solide.</p>`
+<p>Lorsque les versions des parties diffèrent, la vidéo de la caméra de bord peut aider à expliquer le déroulement de l'accident. Elle fait partie des documents de référence.</p>
+
+<p>Beaucoup de caméras de bord écrasent automatiquement les anciens enregistrements; il faut donc sauvegarder la vidéo rapidement après un accident. Le choix d'en installer une vous appartient. Pour toute question, consultez un courtier certifié.</p>`
       },
       {
         question: "Si j'ai 2 véhicules ou plus, puis-je en assurer un seul?",
@@ -337,6 +351,18 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
   <li>Profiter des rabais multi-polices (par exemple, assurer à la fois la maison et l'automobile avec la même compagnie).</li>
   <li>Les véhicules avec des mesures antivol, garés dans des garages sécurisés ou dans des zones de codes postaux à faible risque peuvent tous bénéficier de meilleurs tarifs.</li>
 </ul>`
+      },
+      {
+        question: "Quels changements faut-il signaler à l'assureur avant le renouvellement?",
+        answer: `<p>Avant le renouvellement, les renseignements de votre police doivent correspondre à votre situation réelle. Signalez à votre courtier les changements suivants :</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li>un déménagement ou un changement d'adresse, ou l'ajout d'un nouveau conducteur dans le ménage;</li>
+  <li>un changement de la distance du trajet au travail ou du nombre de kilomètres parcourus par année, ou des modifications à la voiture;</li>
+  <li>des accidents, des contraventions, ou l'utilisation de la voiture pour transporter des passagers ou faire des livraisons contre rémunération.</li>
+</ul>
+
+<p>En cas de changement, avisez votre courtier sans tarder.</p>`
       }
     ]
   }
