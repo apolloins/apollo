@@ -377,5 +377,25 @@ Every registered vehicle on the road must have insurance.</p>
 <p>Not every insurer offers the same options; your broker can tell you which ones apply to your policy.</p>`
       }
     ]
+  },
+  {
+    title: "Home Insurance",
+    items: [
+      {
+        question: "Condo insurance: who insures what?",
+        answer: `<p>In Quebec, a condominium (divided co-ownership) has two insurance policies: the syndicate's and each owner's own.</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>The syndicate insures the whole building:</strong> under article 1073 of the Civil Code of Québec, the syndicate must insure the entire building, private units included, for an amount that covers rebuilding it, evaluated at least every five years. It must also carry liability insurance for itself and its directors.</li>
+  <li><strong>Your improvements are yours:</strong> improvements an owner made to the unit (for example better flooring or cabinets) that can be identified against the syndicate's description of the unit are excluded from the syndicate's insurance; they are generally insured by the owner's own policy.</li>
+  <li><strong>Every owner must carry liability insurance:</strong> under article 1064.1 and the government regulation, the minimum is $1,000,000 in a building with fewer than 13 units and $2,000,000 with 13 or more.</li>
+  <li><strong>The syndicate's deductible:</strong> it is normally paid from the syndicate's self-insurance fund (article 1071.1); if the loss was caused by an owner's fault, the syndicate can claim damages from that owner (article 1074.2).</li>
+</ul>
+
+<p>What each policy covers depends on its own wording; your broker can go through it with you.</p>
+
+<p>Sources: <a href="https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991" class="text-primary underline" target="_blank" rel="noopener">Civil Code of Québec</a>; <a href="https://www.legisquebec.gouv.qc.ca/en/document/cr/CCQ,%20r.%204.1" class="text-primary underline" target="_blank" rel="noopener">Regulation respecting various measures relating to insurance of divided co-ownerships</a>.</p>`
+      }
+    ]
   }
 ];

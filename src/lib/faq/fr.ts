@@ -377,5 +377,25 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
 <p>Les options ne sont pas les mêmes chez tous les assureurs; votre courtier peut vous dire lesquelles s'appliquent à votre police.</p>`
       }
     ]
+  },
+  {
+    title: "Assurance habitation",
+    items: [
+      {
+        question: "Assurance condo : qui assure quoi?",
+        answer: `<p>Au Québec, une copropriété divise comporte deux assurances : celle du syndicat et celle de chaque copropriétaire.</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Le syndicat assure tout l'immeuble :</strong> selon l'article 1073 du Code civil du Québec, le syndicat doit assurer la totalité de l'immeuble, parties privatives comprises, pour un montant qui permet de le reconstruire, évalué au moins tous les cinq ans. Il doit aussi souscrire une assurance responsabilité pour lui-même et ses administrateurs.</li>
+  <li><strong>Vos améliorations vous reviennent :</strong> les améliorations apportées par un copropriétaire à sa partie (par exemple de meilleurs planchers ou armoires), lorsqu'elles peuvent être identifiées par rapport à la description de la partie, sont exclues de l'assurance du syndicat; elles relèvent généralement de l'assurance du copropriétaire.</li>
+  <li><strong>Chaque copropriétaire doit avoir une assurance responsabilité :</strong> selon l'article 1064.1 et le règlement du gouvernement, le minimum est de 1 000 000 $ dans un immeuble de moins de 13 fractions et de 2 000 000 $ à partir de 13.</li>
+  <li><strong>La franchise du syndicat :</strong> elle est normalement payée par le fonds d'autoassurance du syndicat (article 1071.1); si le sinistre est dû à la faute d'un copropriétaire, le syndicat peut lui réclamer des dommages-intérêts (article 1074.2).</li>
+</ul>
+
+<p>Ce que couvre chaque police dépend de son libellé; votre courtier peut le revoir avec vous.</p>
+
+<p>Sources : <a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991" class="text-primary underline" target="_blank" rel="noopener">Code civil du Québec</a>; <a href="https://www.legisquebec.gouv.qc.ca/fr/document/rc/CCQ,%20r.%204.1" class="text-primary underline" target="_blank" rel="noopener">Règlement établissant diverses mesures en matière d'assurance des copropriétés divises</a>.</p>`
+      }
+    ]
   }
 ];

@@ -377,5 +377,25 @@ export const faqGroups = [
 <p>各家保险公司提供的方式不完全一样，具体可以问您的经纪人。</p>`
       }
     ]
+  },
+  {
+    title: "房屋保险",
+    items: [
+      {
+        question: "公寓（condo）保险，谁保什么？",
+        answer: `<p>在魁省，公寓（分户产权，copropriété divise）有两份保险：业主协会（syndicat）的，和业主自己的。</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>协会保整栋楼：</strong>依照《魁省民法典》第1073条，业主协会必须给整栋楼买保险，每家的单元也在里面；保额要够把楼重建起来，并且至少每5年评估一次。协会还必须买责任险，保协会和董事会成员。</li>
+  <li><strong>装修靠自己：</strong>业主自己加的装修和升级（比如换了更好的地板、橱柜），能和协会的“单元描述”区分开的，不在协会的保险里，一般要靠业主自己的保险。</li>
+  <li><strong>业主必须有责任险：</strong>依照第1064.1条和魁省政府的规定，每位业主都必须有个人责任险：不到13个单元的楼，最少100万加元；13个及以上，最少200万加元。</li>
+  <li><strong>协会的免赔额：</strong>协会保险的免赔额，一般由协会的自保基金（fonds d'autoassurance）来付（第1071.1条）；但如果损失是某位业主的过错造成的，协会可以向这位业主索赔（第1074.2条）。</li>
+</ul>
+
+<p>两份保险的具体内容，以各自的保单为准，可以问您的经纪人。</p>
+
+<p>依据：<a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991" class="text-primary underline" target="_blank" rel="noopener">《魁省民法典》</a>；<a href="https://www.legisquebec.gouv.qc.ca/fr/document/rc/CCQ,%20r.%204.1" class="text-primary underline" target="_blank" rel="noopener">魁省分户产权保险规定</a>。</p>`
+      }
+    ]
   }
 ];

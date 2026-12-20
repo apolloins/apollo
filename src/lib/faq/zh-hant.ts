@@ -377,5 +377,25 @@ export const faqGroups = [
 <p>各家保險公司提供的方式不完全一樣，具體可以問您的經紀人。</p>`
       }
     ]
+  },
+  {
+    title: "房屋保險",
+    items: [
+      {
+        question: "公寓（condo）保險，誰保什麼？",
+        answer: `<p>在魁省，公寓（分戶產權，copropriété divise）有兩份保險：業主協會（syndicat）的，和業主自己的。</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>協會保整棟樓：</strong>依照《魁省民法典》第1073條，業主協會必須給整棟樓買保險，每家的單元也在裡面；保額要夠把樓重建起來，並且至少每5年評估一次。協會還必須買責任險，保協會和董事會成員。</li>
+  <li><strong>裝修靠自己：</strong>業主自己加的裝修和升級（比如換了更好的地板、櫥櫃），能和協會的「單元描述」區分開的，不在協會的保險裡，一般要靠業主自己的保險。</li>
+  <li><strong>業主必須有責任險：</strong>依照第1064.1條和魁省政府的規定，每位業主都必須有個人責任險：不到13個單元的樓，最少100萬加元；13個及以上，最少200萬加元。</li>
+  <li><strong>協會的免賠額：</strong>協會保險的免賠額，一般由協會的自保基金（fonds d'autoassurance）來付（第1071.1條）；但如果損失是某位業主的過錯造成的，協會可以向這位業主索賠（第1074.2條）。</li>
+</ul>
+
+<p>兩份保險的具體內容，以各自的保單為準，可以問您的經紀人。</p>
+
+<p>依據：<a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991" class="text-primary underline" target="_blank" rel="noopener">《魁省民法典》</a>；<a href="https://www.legisquebec.gouv.qc.ca/fr/document/rc/CCQ,%20r.%204.1" class="text-primary underline" target="_blank" rel="noopener">魁省分戶產權保險規定</a>。</p>`
+      }
+    ]
   }
 ];
