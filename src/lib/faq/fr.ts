@@ -395,6 +395,21 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
 <p>Ce que couvre chaque police dépend de son libellé; votre courtier peut le revoir avec vous.</p>
 
 <p>Sources : <a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991" class="text-primary underline" target="_blank" rel="noopener">Code civil du Québec</a>; <a href="https://www.legisquebec.gouv.qc.ca/fr/document/rc/CCQ,%20r.%204.1" class="text-primary underline" target="_blank" rel="noopener">Règlement établissant diverses mesures en matière d'assurance des copropriétés divises</a>.</p>`
+      },
+      {
+        question: "Vous partez en hiver : que faire avant de laisser la maison inoccupée?",
+        answer: `<p>L'hiver, le principal risque dans une maison inoccupée est le gel des tuyaux. Quatre choses à faire avant de partir :</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Fermer l'entrée d'eau principale : </strong>ouvrez ensuite un robinet pour vider les tuyaux, puis refermez-le. Un plombier peut vous aider, y compris pour le chauffe-eau. Si la maison est chauffée à l'eau chaude ou munie de gicleurs, consultez un professionnel avant de couper l'eau.</li>
+  <li><strong>Laisser le chauffage en marche : </strong>CAA-Québec conseille de maintenir un logis inoccupé entre 10 et 15 °C.</li>
+  <li><strong>Demander des visites régulières : </strong>une personne de confiance peut entrer vérifier que tout va bien, déneiger et ramasser le courrier.</li>
+  <li><strong>Relire votre police d'assurance habitation : </strong>selon le Bureau d'assurance du Canada, les polices précisent les précautions à prendre en cas d'absence d'un certain nombre de jours en période de chauffage, par exemple la fréquence des visites. Les exigences varient selon l'assureur. CAA-Québec conseille aussi d'aviser l'assureur si la propriété reste inoccupée plus de 30 jours consécutifs.</li>
+</ul>
+
+<p>Le libellé de votre police prévaut. En cas de doute, parlez-en à votre courtier avant de partir.</p>
+
+<p>Sources : <a href="https://www.caaquebec.com/fr/conseils/preparer-un-voyage/aide-memoire-pour-securiser-la-maison-lors-d-une-absence-prolongee" class="text-primary underline" target="_blank" rel="noopener">aide-mémoire de CAA-Québec</a>; <a href="https://www.protegez-vous.ca/argent/absence-hiver-preparatifs" class="text-primary underline" target="_blank" rel="noopener">Protégez-vous, absence en hiver</a>.</p>`
       }
     ]
   }

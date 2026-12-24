@@ -18,7 +18,7 @@ const SLUGS: string[][] = [
   ['who-to-list-as-driver', 'lending-your-car', 'rental-car-insurance', 'accident-between-spouses'],
   ['impaired-driving-accident', 'claim-denial-reasons', 'refused-by-insurers', 'dashcam', 'insuring-only-one-of-several-cars', 'accident-at-dealership-or-garage', 'ontario-plated-car-in-quebec'],
   ['claims-and-premium', 'premium-factors', 'lowering-your-premium', 'renewal-changes', 'how-to-pay-premium'],
-  ['condo-insurance-who-insures-what']
+  ['condo-insurance-who-insures-what', 'winter-trip-empty-home']
 ];
 
 const content = { zh, 'zh-hant': zhHant, en, fr };

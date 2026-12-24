@@ -395,6 +395,21 @@ Every registered vehicle on the road must have insurance.</p>
 <p>What each policy covers depends on its own wording; your broker can go through it with you.</p>
 
 <p>Sources: <a href="https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991" class="text-primary underline" target="_blank" rel="noopener">Civil Code of Québec</a>; <a href="https://www.legisquebec.gouv.qc.ca/en/document/cr/CCQ,%20r.%204.1" class="text-primary underline" target="_blank" rel="noopener">Regulation respecting various measures relating to insurance of divided co-ownerships</a>.</p>`
+      },
+      {
+        question: "Going away in winter: what should I do before leaving my home empty?",
+        answer: `<p>The main worry with an empty home in winter is a frozen, burst pipe. Four things to do before you leave:</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Shut off the main water valve: </strong>then open a tap to drain the pipes, and close it again. A plumber can help, including with the water heater. If your home has hot-water heating or a sprinkler system, ask a professional before shutting off the water.</li>
+  <li><strong>Keep the heating on: </strong>CAA-Québec suggests keeping an unoccupied home between 10 and 15 °C.</li>
+  <li><strong>Have someone check in: </strong>ask a person you trust to go inside regularly, clear the snow and collect the mail.</li>
+  <li><strong>Read your home insurance policy: </strong>according to the Insurance Bureau of Canada, policies set out precautions to take when you are away for a certain number of days during the heating season, such as how often someone must visit. Requirements vary by insurer. CAA-Québec also suggests telling your insurer if the home will be unoccupied for more than 30 consecutive days.</li>
+</ul>
+
+<p>Your own policy wording prevails. If anything is unclear, ask your broker before you leave.</p>
+
+<p>Sources: <a href="https://www.caaquebec.com/fr/conseils/preparer-un-voyage/aide-memoire-pour-securiser-la-maison-lors-d-une-absence-prolongee" class="text-primary underline" target="_blank" rel="noopener">CAA-Québec checklist for long absences (French)</a>; <a href="https://www.protegez-vous.ca/argent/absence-hiver-preparatifs" class="text-primary underline" target="_blank" rel="noopener">Protégez-vous, preparing for a winter absence (French)</a>.</p>`
       }
     ]
   }

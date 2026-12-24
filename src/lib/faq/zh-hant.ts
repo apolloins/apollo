@@ -395,6 +395,21 @@ export const faqGroups = [
 <p>兩份保險的具體內容，以各自的保單為準，可以問您的經紀人。</p>
 
 <p>依據：<a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991" class="text-primary underline" target="_blank" rel="noopener">《魁省民法典》</a>；<a href="https://www.legisquebec.gouv.qc.ca/fr/document/rc/CCQ,%20r.%204.1" class="text-primary underline" target="_blank" rel="noopener">魁省分戶產權保險規定</a>。</p>`
+      },
+      {
+        question: "冬天出門度假，家裡沒人，走之前要做什麼？",
+        answer: `<p>冬天家裡沒人，最怕水管凍裂。走之前，先做四件事：</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>關掉進水總閥：</strong>再打開水龍頭，把管子裡的水放掉，然後關好水龍頭。熱水器怎麼處理，可以請水管工來做。熱水供暖或裝有自動噴淋系統的房子，關水之前先問專業人士。</li>
+  <li><strong>暖氣不要關：</strong>據魁省汽車協會（CAA-Québec）的建議，家裡沒人時，溫度保持在 10 到 15 度。</li>
+  <li><strong>請人定期看看：</strong>請信得過的人定期進屋，看看有沒有異常，順便掃雪、收信。</li>
+  <li><strong>看看房屋保單：</strong>據加拿大保險局（BAC）介紹，冬天（供暖季）離家達到一定天數，保單通常會寫明要做哪些準備，比如多久要有人進屋查看一次。各家保險公司的要求不一樣。CAA-Québec 還建議，連續 30 天以上沒人住，要告訴保險公司。</li>
+</ul>
+
+<p>具體要求以您的保單為準。不清楚，走之前問您的經紀人。</p>
+
+<p>來源：<a href="https://www.caaquebec.com/fr/conseils/preparer-un-voyage/aide-memoire-pour-securiser-la-maison-lors-d-une-absence-prolongee" class="text-primary underline" target="_blank" rel="noopener">CAA-Québec 離家清單（法文）</a>；<a href="https://www.protegez-vous.ca/argent/absence-hiver-preparatifs" class="text-primary underline" target="_blank" rel="noopener">Protégez-vous：冬天離家的準備（法文）</a>。</p>`
       }
     ]
   }
