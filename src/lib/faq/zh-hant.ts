@@ -96,12 +96,12 @@ export const faqGroups = [
       },
       {
         question: "怎麼取消保單，或去掉一輛車？",
-        answer: `<p>大部分魁省的汽車和房屋保險，保單都是預設自動續保的。如果需要取消，一定要手動辦理。</p>
+        answer: `<p>在魁省，車險到期時，如果您不答覆，保單會自動續保。房屋保險各家做法不同，要看您的保單。如果需要取消，一定要手動辦理。</p>
 
 <ol class="ml-6 space-y-2">
   <li><strong>書面申請：</strong>要用書面的申請，寫清楚保單號、取消什麼、從哪天開始，並簽名、寫上日期。</li>
   <li><strong>去掉一輛車：</strong>不等於取消整張保單，其他的車還要繼續保險。</li>
-  <li><strong>取消之前：</strong>先問清楚經紀人，手續怎麼辦、哪天生效。</li>
+  <li><strong>取消之前：</strong>先問清楚經紀人，手續怎麼辦、哪天生效、提前取消有沒有費用。</li>
 </ol>`
       }
     ]
@@ -181,13 +181,17 @@ export const faqGroups = [
       {
         question: "如果對方肇事逃逸怎麼辦？",
         answer: `<ol class="ml-6 space-y-3">
-  <li><strong>立即報警：</strong><br>
-  撥打911或當地警察局電話，獲取一個報警號 (Police Report Number)。</li>
+  <li><strong>盡快報警：</strong><br>
+  有人受傷或情況緊急，打911；不緊急的，聯絡當地警察局（在蒙特婁，可以找社區警局，或在警察局網站上報案）。請記下報案編號。</li>
 
-  <li><strong>聯繫保險公司：</strong><br>
-  將報警號提供給您的保險公司並報案。<br>
-  在這種情況下，如果您有撞擊險，通常可以獲得理賠（可能需支付免賠額）。</li>
-</ol>`
+  <li><strong>聯絡保險公司：</strong><br>
+  盡快告訴您的保險公司或經紀人，並提供報案編號。事故經過，請如實說明。</li>
+
+  <li><strong>SAAQ 的賠償申請：</strong><br>
+  如果您的保單不含肇事逃逸的車輛損失保障，又找不到肇事者，符合條件的可以向 SAAQ 申請財產損失賠償：事故後48小時內要報警，60天內要提出申請，SAAQ 評估之前不要修車。 <a href="https://saaq.gouv.qc.ca/accident-route/delit-fuite" class="text-primary underline" target="_blank" rel="noopener">查看 SAAQ 的全部條件（法文）</a></li>
+</ol>
+
+<p>您的車損怎麼處理，以保單和保險公司的答覆為準。</p>`
       },
       {
         question: "修車一定要去保險公司指定車行嗎？",
@@ -332,7 +336,7 @@ export const faqGroups = [
 
 <ul class="ml-6 space-y-1 list-disc">
   <li>年齡</li>
-  <li>婚姻狀態</li>
+  <li>婚姻狀態（主要針對年輕司機）</li>
   <li>駕駛記錄（違章/事故）</li>
   <li>保險與駕齡</li>
   <li>住址（郵編區風險）</li>

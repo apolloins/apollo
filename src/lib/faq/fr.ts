@@ -96,12 +96,12 @@ Désigne généralement l'assurance responsabilité civile plus la couverture de
       },
       {
         question: "Comment annuler une police, ou retirer une voiture?",
-        answer: `<p>Au Québec, la plupart des polices d'assurance auto et habitation se renouvellent automatiquement. Si vous voulez annuler, vous devez faire les démarches vous-même.</p>
+        answer: `<p>Au Québec, une police d'assurance auto se renouvelle automatiquement à l'échéance si vous ne répondez pas. En assurance habitation, la pratique varie : consultez votre police. Si vous voulez annuler, vous devez faire les démarches vous-même.</p>
 
 <ol class="ml-6 space-y-2">
   <li><strong>Demande écrite :</strong> envoyez une demande écrite indiquant le numéro de police, ce qui est annulé et la date de début, signée et datée.</li>
   <li><strong>Retirer une voiture :</strong> cela ne revient pas à annuler toute la police. Les autres voitures doivent rester assurées.</li>
-  <li><strong>Avant d'annuler :</strong> demandez à votre courtier quelles sont les démarches et à quelle date le changement prend effet.</li>
+  <li><strong>Avant d'annuler :</strong> demandez à votre courtier quelles sont les démarches à quelle date le changement prend effet et si des frais s'appliquent en cas d'annulation anticipée.</li>
 </ol>`
       }
     ]
@@ -181,13 +181,17 @@ Le montant à choisir dépend de votre situation. Consultez un courtier certifi�
       {
         question: "Que dois-je faire si l'autre partie fuit la scène?",
         answer: `<ol class="ml-6 space-y-3">
-  <li><strong>Signaler immédiatement :</strong><br>
-  Appeler le 911 ou le poste de police local pour obtenir un numéro de rapport de police.</li>
+  <li><strong>Avisez la police dès que possible :</strong><br>
+  Composez le 911 s'il y a des blessés ou une urgence; sinon, communiquez avec votre service de police local (à Montréal, le poste de quartier ou le rapport de police en ligne). Conservez le numéro du rapport.</li>
 
-  <li><strong>Contacter la compagnie d'assurance :</strong><br>
-  Fournir le numéro de rapport de police à votre compagnie d'assurance lors du dépôt d'une réclamation.<br>
-  Dans cette situation, si vous avez une couverture Collision, vous pouvez généralement obtenir une réclamation (peut nécessiter le paiement de la franchise).</li>
-</ol>`
+  <li><strong>Communiquez avec votre assureur :</strong><br>
+  Avisez votre assureur ou votre courtier le plus tôt possible et donnez-lui le numéro du rapport de police. Décrivez les faits avec exactitude.</li>
+
+  <li><strong>La demande d'indemnité à la SAAQ :</strong><br>
+  Si votre police ne couvre pas les délits de fuite et que l'autre conducteur est introuvable, vous pourriez présenter à la SAAQ une demande d'indemnité pour dommages matériels, à certaines conditions : aviser la police dans les 48 heures, présenter la demande dans les 60 jours et ne pas réparer le véhicule avant l'évaluation de la SAAQ. <a href="https://saaq.gouv.qc.ca/accident-route/delit-fuite" class="text-primary underline" target="_blank" rel="noopener">Voir toutes les conditions de la SAAQ</a></li>
+</ol>
+
+<p>Le traitement des dommages à votre véhicule dépend de votre police et de la décision de votre assureur.</p>`
       },
       {
         question: "Dois-je utiliser l'atelier de réparation désigné par la compagnie d'assurance?",
@@ -332,7 +336,7 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
 
 <ul class="ml-6 space-y-1 list-disc">
   <li>Âge</li>
-  <li>État matrimonial</li>
+  <li>État matrimonial (surtout pour les jeunes conducteurs)</li>
   <li>Dossier de conduite (infractions/accidents)</li>
   <li>Expérience d'assurance et de conduite</li>
   <li>Adresse (zone de risque du code postal)</li>

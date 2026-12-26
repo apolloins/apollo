@@ -96,12 +96,12 @@ export const faqGroups = [
       },
       {
         question: "怎么取消保单，或去掉一辆车？",
-        answer: `<p>大部分魁省的汽车和房屋保险，保单都是默认自动续保的。如果需要取消，一定要手动办理。</p>
+        answer: `<p>在魁省，车险到期时，如果您不答复，保单会自动续保。房屋保险各家做法不同，要看您的保单。如果需要取消，一定要手动办理。</p>
 
 <ol class="ml-6 space-y-2">
   <li><strong>书面申请：</strong>要用书面的申请，写清楚保单号、取消什么、从哪天开始，并签名、写上日期。</li>
   <li><strong>去掉一辆车：</strong>不等于取消整张保单，其他的车还要继续保险。</li>
-  <li><strong>取消之前：</strong>先问清楚经纪人，手续怎么办、哪天生效。</li>
+  <li><strong>取消之前：</strong>先问清楚经纪人，手续怎么办、哪天生效、提前取消有没有费用。</li>
 </ol>`
       }
     ]
@@ -181,13 +181,17 @@ export const faqGroups = [
       {
         question: "如果对方肇事逃逸怎么办？",
         answer: `<ol class="ml-6 space-y-3">
-  <li><strong>立即报警：</strong><br>
-  拨打911或当地警察局电话，获取一个报警号 (Police Report Number)。</li>
+  <li><strong>尽快报警：</strong><br>
+  有人受伤或情况紧急，打911；不紧急的，联系当地警察局（在蒙特利尔，可以找社区警局，或在警察局网站上报案）。请记下报案编号。</li>
 
   <li><strong>联系保险公司：</strong><br>
-  将报警号提供给您的保险公司并报案。<br>
-  在这种情况下，如果您有撞击险，通常可以获得理赔（可能需支付免赔额）。</li>
-</ol>`
+  尽快告诉您的保险公司或经纪人，并提供报案编号。事故经过，请如实说明。</li>
+
+  <li><strong>SAAQ 的赔偿申请：</strong><br>
+  如果您的保单不含肇事逃逸的车辆损失保障，又找不到肇事者，符合条件的可以向 SAAQ 申请财产损失赔偿：事故后48小时内要报警，60天内要提出申请，SAAQ 评估之前不要修车。 <a href="https://saaq.gouv.qc.ca/accident-route/delit-fuite" class="text-primary underline" target="_blank" rel="noopener">查看 SAAQ 的全部条件（法文）</a></li>
+</ol>
+
+<p>您的车损怎么处理，以保单和保险公司的答复为准。</p>`
       },
       {
         question: "修车一定要去保险公司指定车行吗？",
@@ -332,7 +336,7 @@ export const faqGroups = [
 
 <ul class="ml-6 space-y-1 list-disc">
   <li>年龄</li>
-  <li>婚姻状态</li>
+  <li>婚姻状态（主要针对年轻司机）</li>
   <li>驾驶记录（违章/事故）</li>
   <li>保险与驾龄</li>
   <li>住址（邮编区风险）</li>

@@ -96,12 +96,12 @@ Usually refers to having Third-Party Liability insurance plus coverage for your 
       },
       {
         question: "How do I cancel a policy, or remove one car?",
-        answer: `<p>Most car and home insurance policies in Quebec renew automatically. If you want to cancel, you must take the steps yourself.</p>
+        answer: `<p>In Quebec, a car insurance policy renews automatically at expiry if you do not respond. Practice varies for home insurance: check your policy. If you want to cancel, you must take the steps yourself.</p>
 
 <ol class="ml-6 space-y-2">
   <li><strong>Written request:</strong> send a written request that gives the policy number, what is being cancelled and the start date, signed and dated.</li>
   <li><strong>Removing one car:</strong> this is not cancelling the whole policy. The other cars must stay insured.</li>
-  <li><strong>Before you cancel:</strong> ask your broker what the steps are and on what date the change takes effect.</li>
+  <li><strong>Before you cancel:</strong> ask your broker what the steps are and on what date the change takes effect, and whether there is a charge for cancelling early.</li>
 </ol>`
       }
     ]
@@ -181,13 +181,17 @@ How much to choose depends on your own situation. Ask a licensed broker.</p>`
       {
         question: "What should I do if the other party flees the scene?",
         answer: `<ol class="ml-6 space-y-3">
-  <li><strong>Report immediately:</strong><br>
-  Call 911 or the local police station to obtain a Police Report Number.</li>
+  <li><strong>Report it to the police as soon as possible:</strong><br>
+  Call 911 if someone is hurt or it is an emergency; otherwise contact your local police (in Montreal, your neighbourhood station or the police service's online report). Keep the report number.</li>
 
-  <li><strong>Contact insurance company:</strong><br>
-  Provide the police report number to your insurance company when filing a claim.<br>
-  In this situation, if you have Collision coverage, you can typically get a claim (may need to pay the deductible).</li>
-</ol>`
+  <li><strong>Contact your insurer:</strong><br>
+  Tell your insurer or broker as soon as possible and give them the police report number. Describe what happened accurately.</li>
+
+  <li><strong>Applying to the SAAQ:</strong><br>
+  If your policy does not include coverage for hit-and-run damage and the other driver cannot be identified, you may be able to apply to the SAAQ for compensation for property damage if you meet its conditions: report to the police within 48 hours, apply within 60 days, and do not repair the car before the SAAQ has assessed it. <a href="https://saaq.gouv.qc.ca/accident-route/delit-fuite" class="text-primary underline" target="_blank" rel="noopener">See all of the SAAQ's conditions (French)</a></li>
+</ol>
+
+<p>How the damage to your car is handled depends on your policy and your insurer's decision.</p>`
       },
       {
         question: "Must I use the insurance company's designated repair shop?",
@@ -332,7 +336,7 @@ Every registered vehicle on the road must have insurance.</p>
 
 <ul class="ml-6 space-y-1 list-disc">
   <li>Age</li>
-  <li>Marital status</li>
+  <li>Marital status (mainly for young drivers)</li>
   <li>Driving record (violations/accidents)</li>
   <li>Insurance and driving experience</li>
   <li>Address (postal code risk area)</li>
