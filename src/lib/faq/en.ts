@@ -302,7 +302,17 @@ Every registered vehicle on the road must have insurance.</p>
       },
       {
         question: "If an accident occurs at a dealership or repair shop, who handles the claim?",
-        answer: `<p>The dealership or repair shop's commercial insurance (Garage Policy) handles the claim.</p>`
+        answer: `<p>It depends on what happened:</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>The car, while in the garage's hands, causes damage to others (for example on a test drive): </strong>under section 6.9 of Quebec's standard automobile policy (Q.P.F. No. 1), the garage's liability insurance generally applies first; the owner's policy steps in only if the garage's insurance is insufficient.</li>
+  <li><strong>The garage damages the car itself: </strong>according to the Office de la protection du consommateur (OPC), the garage may be held responsible. First ask it to cover the costs. If it refuses, you can have another mechanic evaluate the car's condition, then send the garage a formal notice.</li>
+  <li><strong>The garage's own insurance (Garage Policy): </strong>this is commercial insurance bought by the garage. In the standard form (Q.P.F. No. 4), the liability coverage for damage to customers' vehicles is optional, so it varies from one garage to another.</li>
+</ul>
+
+<p>Who handles the claim depends on the circumstances and on each policy. If in doubt, ask your broker.</p>
+
+<p>Sources: <a href="https://promutuelassurance.ca/sites/default/files/2025-01/fpq1_avenants_fr_01-2025.pdf" class="text-primary underline" target="_blank" rel="noopener">Q.P.F. No. 1 (French, January 15, 2025 version)</a>; <a href="https://www.promutuelassurance.ca/sites/default/files/2024-06/fpq4.pdf" class="text-primary underline" target="_blank" rel="noopener">Q.P.F. No. 4, garage form (French)</a>; <a href="https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/in-case-of-problems-after-repair/garage-damage" class="text-primary underline" target="_blank" rel="noopener">OPC, vehicle damaged by the garage</a>.</p>`
       },
       {
         question: "Is it safe to drive an Ontario-plated car in Quebec?",
@@ -414,6 +424,20 @@ Every registered vehicle on the road must have insurance.</p>
 <p>Your own policy wording prevails. If anything is unclear, ask your broker before you leave.</p>
 
 <p>Sources: <a href="https://www.caaquebec.com/fr/conseils/preparer-un-voyage/aide-memoire-pour-securiser-la-maison-lors-d-une-absence-prolongee" class="text-primary underline" target="_blank" rel="noopener">CAA-Québec checklist for long absences (French)</a>; <a href="https://www.protegez-vous.ca/argent/absence-hiver-preparatifs" class="text-primary underline" target="_blank" rel="noopener">Protégez-vous, preparing for a winter absence (French)</a>.</p>`
+      },
+      {
+        question: 'Home insurance: what is the difference between "surface water" and "sewer backup"?',
+        answer: `<p>Home and condo policies often mention several kinds of water, and they do not mean the same thing:</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Sewer backup: </strong>water that backs up or overflows from sewers or foundation (French) drains.</li>
+  <li><strong>Surface water: </strong>for example water that collects on the ground after heavy rain or snowmelt, then seeps or flows into the building.</li>
+  <li><strong>Overflowing rivers and lakes (flood, <em>crue des eaux</em>): </strong>water rising over dry land. It is generally listed separately, and may not be offered at every address.</li>
+</ul>
+
+<p>According to InfoAssurance, the Insurance Bureau of Canada's Quebec website, these risks are not automatically included in a basic home insurance contract; they are usually added by endorsement. Your policy shows which ones you have and for what amount. If in doubt, ask your broker.</p>
+
+<p>Sources: <a href="https://www.infoassurance.ca/comprendre-l-assurance-habitation/assurer-votre-habitation/les-protections-supplementaires/" class="text-primary underline" target="_blank" rel="noopener">InfoAssurance, additional protections (French)</a>; <a href="https://www.ibc.ca/stay-protected/severe-weather-centre/flooding-and-insurance" class="text-primary underline" target="_blank" rel="noopener">Insurance Bureau of Canada, flooding and insurance</a>.</p>`
       }
     ]
   }

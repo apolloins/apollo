@@ -302,7 +302,17 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
       },
       {
         question: "Si un accident se produit chez un concessionnaire ou un atelier de réparation, qui gère la réclamation?",
-        answer: `<p>L'assurance des entreprises du concessionnaire ou de l'atelier de réparation (Police de Garage) gère la réclamation.</p>`
+        answer: `<p>Tout dépend de la situation :</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Le véhicule confié au garage cause un dommage à autrui (par exemple lors d'un essai routier) : </strong>selon l'article 6.9 de la police d'assurance automobile du Québec (F.P.Q. no 1), c'est généralement l'assurance responsabilité du garagiste qui s'applique en premier; celle du propriétaire intervient seulement si elle est insuffisante.</li>
+  <li><strong>Le garage endommage le véhicule lui-même : </strong>selon l'Office de la protection du consommateur (OPC), le garage peut être tenu responsable. Demandez-lui d'abord d'assumer les frais. S'il refuse, vous pouvez faire évaluer l'état du véhicule par un autre mécanicien, puis envoyer une mise en demeure au garage.</li>
+  <li><strong>L'assurance du garagiste (police de garage) : </strong>il s'agit d'une assurance des entreprises souscrite par le garage. Dans le formulaire standard (F.P.Q. no 4), la garantie de responsabilité pour les dommages aux véhicules confiés est optionnelle; elle varie donc d'un garage à l'autre.</li>
+</ul>
+
+<p>Le traitement dépend des circonstances et de chaque police. En cas de doute, consultez votre courtier.</p>
+
+<p>Sources : <a href="https://promutuelassurance.ca/sites/default/files/2025-01/fpq1_avenants_fr_01-2025.pdf" class="text-primary underline" target="_blank" rel="noopener">F.P.Q. no 1 (version du 15 janvier 2025)</a>; <a href="https://www.promutuelassurance.ca/sites/default/files/2024-06/fpq4.pdf" class="text-primary underline" target="_blank" rel="noopener">F.P.Q. no 4, formulaire des garagistes</a>; <a href="https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/in-case-of-problems-after-repair/garage-damage" class="text-primary underline" target="_blank" rel="noopener">OPC, véhicule endommagé par le garage (en anglais)</a>.</p>`
       },
       {
         question: "Est-il sûr de conduire une voiture immatriculée en Ontario au Québec?",
@@ -414,6 +424,20 @@ Chaque véhicule immatriculé sur la route doit avoir une assurance.</p>
 <p>Le libellé de votre police prévaut. En cas de doute, parlez-en à votre courtier avant de partir.</p>
 
 <p>Sources : <a href="https://www.caaquebec.com/fr/conseils/preparer-un-voyage/aide-memoire-pour-securiser-la-maison-lors-d-une-absence-prolongee" class="text-primary underline" target="_blank" rel="noopener">aide-mémoire de CAA-Québec</a>; <a href="https://www.protegez-vous.ca/argent/absence-hiver-preparatifs" class="text-primary underline" target="_blank" rel="noopener">Protégez-vous, absence en hiver</a>.</p>`
+      },
+      {
+        question: "Assurance habitation : quelle différence entre « eaux de surface » et « refoulement d'égout »?",
+        answer: `<p>Les polices habitation et copropriété mentionnent souvent plusieurs types d'eau, qui ne désignent pas la même chose :</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>Refoulement d'égout : </strong>l'eau qui refoule ou déborde des égouts ou des drains français.</li>
+  <li><strong>Eaux de surface : </strong>par exemple l'eau qui s'accumule au sol après une forte pluie ou la fonte des neiges, puis s'infiltre ou pénètre dans le bâtiment.</li>
+  <li><strong>Crue des eaux : </strong>une rivière ou un lac qui déborde sur la terre ferme. Elle figure généralement à part et n'est pas toujours offerte, selon l'emplacement.</li>
+</ul>
+
+<p>Selon InfoAssurance, le site du Bureau d'assurance du Canada, ces risques ne sont pas inclus automatiquement dans le contrat de base; ils s'ajoutent habituellement par avenant. Votre police indique lesquels vous avez et pour quel montant. En cas de doute, consultez votre courtier.</p>
+
+<p>Sources : <a href="https://www.infoassurance.ca/comprendre-l-assurance-habitation/assurer-votre-habitation/les-protections-supplementaires/" class="text-primary underline" target="_blank" rel="noopener">InfoAssurance, les protections supplémentaires</a>; <a href="https://www.ibc.ca/stay-protected/severe-weather-centre/flooding-and-insurance" class="text-primary underline" target="_blank" rel="noopener">Bureau d’assurance du Canada, inondation et assurance (en anglais)</a>.</p>`
       }
     ]
   }

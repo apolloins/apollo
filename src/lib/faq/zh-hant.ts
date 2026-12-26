@@ -302,7 +302,17 @@ export const faqGroups = [
       },
       {
         question: "在4S店或修車行內發生事故，由誰理賠？",
-        answer: `<p>由4S店或車行的商業保險（車行險，Garage Policy）負責理賠。</p>`
+        answer: `<p>先看是哪一種情況：</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>車在車行手裡，給別人造成了損失（比如試車時）：</strong>按魁省標準車險保單（F.P.Q. 1）第6.9條，一般先由車行的責任險處理；車行的保險不夠時，車主的保險才介入。</li>
+  <li><strong>車本身被車行弄壞了：</strong>據魁省消費者保護局（OPC）說明，車行可能要承擔責任。先請車行承擔費用；車行不肯，可以請另一位修車師傅檢查車況，再向車行發正式催告（mise en demeure）。</li>
+  <li><strong>車行自己的保險（車行險，Garage Policy）：</strong>是車行買的商業保險。在標準保單（F.P.Q. 4）裡，針對客戶車輛損壞的那部分責任保障是可選的，每家車行買了什麼不一樣。</li>
+</ul>
+
+<p>具體由誰處理，要看當時的情況和各自的保單；不確定，請問您的經紀人。</p>
+
+<p>來源：<a href="https://promutuelassurance.ca/sites/default/files/2025-01/fpq1_avenants_fr_01-2025.pdf" class="text-primary underline" target="_blank" rel="noopener">F.P.Q. 1 標準保單（法文，2025年1月15日版）</a>；<a href="https://www.promutuelassurance.ca/sites/default/files/2024-06/fpq4.pdf" class="text-primary underline" target="_blank" rel="noopener">F.P.Q. 4 車行保單（法文）</a>；<a href="https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/in-case-of-problems-after-repair/garage-damage" class="text-primary underline" target="_blank" rel="noopener">魁省消費者保護局：車被車行弄壞（英文）</a>。</p>`
       },
       {
         question: "在魁省開安省牌照的車安全嗎？",
@@ -414,6 +424,20 @@ export const faqGroups = [
 <p>具體要求以您的保單為準。不清楚，走之前問您的經紀人。</p>
 
 <p>來源：<a href="https://www.caaquebec.com/fr/conseils/preparer-un-voyage/aide-memoire-pour-securiser-la-maison-lors-d-une-absence-prolongee" class="text-primary underline" target="_blank" rel="noopener">CAA-Québec 離家清單（法文）</a>；<a href="https://www.protegez-vous.ca/argent/absence-hiver-preparatifs" class="text-primary underline" target="_blank" rel="noopener">Protégez-vous：冬天離家的準備（法文）</a>。</p>`
+      },
+      {
+        question: "房屋保險裡的“地表水”和“污水倒灌”，有什麼區別？",
+        answer: `<p>房屋保單和公寓保單上，常見幾種和水有關的保障，意思不一樣：</p>
+
+<ul class="ml-6 space-y-1 list-disc">
+  <li><strong>污水倒灌（refoulement d'égout）：</strong>下水道或地基排水管（drain français）裡的水，倒流、溢出來。</li>
+  <li><strong>地表水（eaux de surface）：</strong>比如大雨或融雪以後，地面上的積水滲進、流進屋裡。</li>
+  <li><strong>河水氾濫（crue des eaux）：</strong>河流、湖泊漲水，漫到陸地上。保單上一般單獨列出來，不一定每個地址都能買到。</li>
+</ul>
+
+<p>據加拿大保險局（BAC）的 InfoAssurance 網站，這幾種水不會自動包括在基本的房屋保險裡，通常是另外加的附加保障（avenant）。您的保單有哪幾種、保額多少，以保單為準；不確定，請問您的經紀人。</p>
+
+<p>來源：<a href="https://www.infoassurance.ca/comprendre-l-assurance-habitation/assurer-votre-habitation/les-protections-supplementaires/" class="text-primary underline" target="_blank" rel="noopener">InfoAssurance：附加保障（法文）</a>；<a href="https://www.ibc.ca/stay-protected/severe-weather-centre/flooding-and-insurance" class="text-primary underline" target="_blank" rel="noopener">加拿大保險局：水災與保險（英文）</a>。</p>`
       }
     ]
   }
