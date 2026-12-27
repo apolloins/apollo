@@ -2,13 +2,13 @@
 title: "Snow is coming: what about a car parked on the street?"
 date: 2026-12-26
 category: local
-summary: "On December 26 Environment Canada announced potentially significant snow in southern and central Quebec from Monday afternoon until Tuesday evening. How parking works in Montréal during snow removal, where to check, and what to clear before you drive."
+summary: "On December 27 Environment Canada announced potentially significant snow in the Montréal area, mixed with ice pellets at times, from Monday evening until Tuesday evening. How parking works in Montréal during snow removal, where to check, and what to clear before you drive."
 source:
   name: "Ville de Montréal: parking your vehicle in winter (French)"
   url: "https://montreal.ca/articles/comment-stationner-votre-vehicule-en-hiver-4145"
 ---
 
-On **December 26, 2026**, Environment Canada issued a special weather statement: southern and central Quebec could get significant snow from the **afternoon of Monday, December 28 until the evening of Tuesday, December 29**. It adds that the system's track is still uncertain, which could affect the amount and type of precipitation, so keep an eye on the latest forecast.
+On **December 27, 2026**, Environment Canada updated its special weather statement: the Montréal area could get significant snow, mixed with ice pellets at times, from the **evening of Monday, December 28 until the evening of Tuesday, December 29**. It adds that the system's track is still uncertain, which could affect the amount and type of precipitation, so keep an eye on the latest forecast.
 
 The rules below are Montréal's. **Other cities have their own rules: check your municipality's notices.**
 

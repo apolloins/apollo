@@ -2,13 +2,13 @@
 title: "La neige arrive : que faire de sa voiture stationnée dans la rue ?"
 date: 2026-12-26
 category: local
-summary: "Le 26 décembre, Environnement Canada a annoncé des quantités de neige potentiellement importantes dans le sud et le centre du Québec, de lundi après-midi à mardi soir. Le stationnement à Montréal pendant le chargement de la neige, où s'informer et quoi déneiger avant de prendre la route."
+summary: "Le 27 décembre, Environnement Canada a annoncé des quantités de neige potentiellement importantes dans la région de Montréal, mêlées par moments de grésil, de lundi soir à mardi soir. Le stationnement à Montréal pendant le chargement de la neige, où s'informer et quoi déneiger avant de prendre la route."
 source:
   name: "Ville de Montréal : comment stationner votre véhicule en hiver"
   url: "https://montreal.ca/articles/comment-stationner-votre-vehicule-en-hiver-4145"
 ---
 
-Le **26 décembre 2026**, Environnement Canada a publié un bulletin météorologique spécial : le sud et le centre du Québec pourraient recevoir des quantités importantes de neige de **l'après-midi du lundi 28 décembre au soir du mardi 29 décembre**. La trajectoire du système demeure incertaine, ce qui pourrait modifier la quantité et le type de précipitations : suivez les prévisions les plus récentes.
+Le **27 décembre 2026**, Environnement Canada a mis à jour son bulletin météorologique spécial : la région de Montréal pourrait recevoir des quantités importantes de neige, mêlée par moments de grésil, **du soir du lundi 28 décembre au soir du mardi 29 décembre**. La trajectoire du système demeure incertaine, ce qui pourrait modifier la quantité et le type de précipitations : suivez les prévisions les plus récentes.
 
 Les règles ci-dessous sont celles de Montréal. **Chaque ville a les siennes : consultez les avis de votre municipalité.**
 
