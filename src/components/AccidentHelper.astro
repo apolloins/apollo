@@ -1,0 +1,43 @@
+---
+// Card on the claims pages: link to the accident report helper
+// (accident.apolloins.ca, own repository). A free tool that records facts
+// only: never say or imply that it advises, decides fault or replaces the
+// official Constat amiable. Its screens are in Chinese.
+interface Props { lang: 'zh' | 'zh-hant' | 'en' | 'fr' }
+const { lang } = Astro.props;
+
+const strings = {
+  zh: {
+    title: '事故报告助手（免费）',
+    text: '刚出了车祸，不会说法语？用手机打开，跟着中文提示一步步记录：时间地点、双方证件、现场照片。事故经过用普通话说就行，AI 会翻译成法语，由您核对。最后得到一份法语报告，附中文对照和照片，可以发给对方司机和保险公司。',
+    cta: '打开事故报告助手',
+    note: '不是我们的客户也可以用。它只帮您记录和翻译，不判断责任，不提供建议，也不是官方的事故处理单（Constat Amiable）。有人受伤请先拨打 911。'
+  },
+  'zh-hant': {
+    title: '事故報告助手（免費）',
+    text: '剛出了車禍，不會說法語？用手機打開，跟著中文提示一步步記錄：時間地點、雙方證件、現場照片。事故經過用普通話說就行，AI 會翻譯成法語，由您核對。最後得到一份法語報告，附中文對照和照片，可以發給對方司機和保險公司。工具的畫面是簡體中文。',
+    cta: '打開事故報告助手',
+    note: '不是我們的客戶也可以用。它只幫您記錄和翻譯，不判斷責任，不提供建議，也不是官方的事故處理單（Constat Amiable）。有人受傷請先撥打 911。'
+  },
+  en: {
+    title: 'Accident report helper (free, in Chinese)',
+    text: 'For Mandarin speakers who have just had a car accident. The phone screen guides you in Chinese through the time and place, both drivers’ documents and photos of the scene. You describe what happened in Mandarin, AI translates it into French, and you check it. You end up with a report in French, with a Chinese copy and the photos, to send to the other driver and your insurer.',
+    cta: 'Open the accident report helper',
+    note: 'You do not need to be our client. The tool only records and translates: it does not assess fault or give advice, and it is not the official Joint Report (Constat Amiable). If anyone is hurt, call 911 first.'
+  },
+  fr: {
+    title: 'Aide au rapport d’accident (gratuit, en chinois)',
+    text: 'Pour les personnes qui parlent mandarin et viennent d’avoir un accident de voiture. Sur le téléphone, l’outil guide en chinois : heure et lieu, documents des deux conducteurs, photos des lieux. Vous racontez les faits en mandarin, l’IA les traduit en français et vous vérifiez. Vous obtenez un rapport en français, avec une copie en chinois et les photos, à transmettre à l’autre conducteur et à votre assureur.',
+    cta: 'Ouvrir l’outil',
+    note: 'Il n’est pas nécessaire d’être notre client. L’outil sert seulement à noter et à traduire : il n’établit pas la responsabilité, ne donne pas de conseils et n’est pas le constat amiable officiel. Si quelqu’un est blessé, appelez d’abord le 911.'
+  }
+};
+const t = strings[lang];
+---
+
+<div id="accident-helper" class="max-w-3xl mx-auto mt-6 bg-white border border-gray-200 border-l-4 border-l-secondary rounded-lg shadow-sm p-6 scroll-mt-24">
+  <h3 class="text-xl md:text-xl lg:text-xl font-semibold mb-4">{t.title}</h3>
+  <p class="mb-4">{t.text}</p>
+  <a href="https://accident.apolloins.ca/" target="_blank" rel="noopener" class="btn-primary text-center block">{t.cta}</a>
+  <p class="mt-4 text-sm text-dark/70">{t.note}</p>
+</div>

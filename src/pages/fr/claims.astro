@@ -1,6 +1,7 @@
 
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import AccidentHelper from '../../components/AccidentHelper.astro';
 
 // Define the language
 const lang = 'fr';
@@ -140,6 +141,8 @@ const apolloSupport = [
         </div>
         <p class="mt-4 text-sm text-dark/70">La traduction de référence en chinois est fournie à titre indicatif seulement; en cas de divergence avec le texte français officiel, ce dernier prévaut. Remplir le constat amiable ne constitue pas une reconnaissance de responsabilité.</p>
       </div>
+
+      <AccidentHelper lang={lang} />
     </div>
   </section>
 
