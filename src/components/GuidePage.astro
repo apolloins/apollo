@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactLead from './ContactLead.astro';
+import insurers from '../lib/insurers.json';
+import { guide as zh } from '../lib/guide/zh';
+import { guide as zhHant } from '../lib/guide/zh-hant';
+
+interface Props { lang: 'zh' | 'zh-hant' }
+const { lang } = Astro.props;
+const t = lang === 'zh-hant' ? zhHant : zh;
+const lines = insurers.map(i => {
+  // A line that is not simply 24/7 must carry its condition.
+  if (!i.note && i.hours !== '24/7') throw new Error(`insurers.json: ${i.name} needs a note`);
+  return { ...i, when: (lang === 'zh-hant' ? i.noteHant : i.note) || t.allDay };
+});
+const checked = insurers.map(i => i.checked).sort()[0];
+const h2 = 'text-xl md:text-2xl lg:text-2xl mb-4';
+const url = (href: string) => (href.startsWith('http') ? href : `/${lang}${href}`);
+---
+
+<BaseLayout title={t.title} description={t.description} lang={lang} langs={['zh', 'zh-hant']}>
+  <section class="bg-gradient-to-r from-primary to-accent text-white py-8 md:py-12">
+    <div class="container max-w-3xl">
+      <h1 class="text-2xl md:text-3xl lg:text-4xl">{t.title}</h1>
+      <p class="mt-2 opacity-90">{t.subtitle}</p>
+    </div>
+  </section>
+
+  <div class="container max-w-3xl py-6 space-y-10">
+    <nav class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-sm font-medium">
+      <a href="#contact" class="bg-white rounded-md shadow-sm px-2 py-3 text-primary">{t.nav.contact}</a>
+      <a href="#notes" class="bg-white rounded-md shadow-sm px-2 py-3 text-primary">{t.nav.notes}</a>
+      <a href="#claims" class="bg-white rounded-md shadow-sm px-2 py-3 text-primary">{t.nav.claims}</a>
+      <a href="#links" class="bg-white rounded-md shadow-sm px-2 py-3 text-primary">{t.nav.links}</a>
+    </nav>
+
+    <ContactLead {...t.contact}>
+      <p><a href={`/${lang}/team`} class="text-primary hover:underline">{t.contact.team} →</a></p>
+    </ContactLead>
+
+    <section>
+      <h2 class={h2}>{t.helpTitle}</h2>
+      <div class="bg-white rounded-lg shadow-sm p-5">
+        <ul class="list-disc ml-5 space-y-1">{t.help.map(item => <li>{item}</li>)}</ul>
+        <p class="mt-4"><a href={`/${lang}/quote`} class="text-primary hover:underline">{t.quoteLink} →</a></p>
+      </div>
+    </section>
+
+    <section id="notes" class="scroll-mt-24">
+      <h2 class={h2}>{t.notesTitle}</h2>
+      <p class="mb-4">{t.notesIntro}</p>
+      <ol class="space-y-3">
+        {t.notes.map((note, i) => (
+          <li class="flex gap-3 bg-white rounded-lg shadow-sm p-4">
+            <span class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white font-bold">{i + 1}</span>
+            <div>
+              <p class="font-semibold text-lg">{note.title}</p>
+              <p>{note.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section id="claims" class="scroll-mt-24">
+      <h2 class={h2}>{t.claimsTitle}</h2>
+      <p class="bg-red-600 text-white font-semibold rounded-lg px-4 py-3 mb-4">{t.claimsEmergency}</p>
+      <p class="mb-6">{t.claimsText}</p>
+      <h3 class="text-lg md:text-lg lg:text-xl mb-2">{t.linesTitle}</h3>
+      <p class="mb-3 text-sm text-dark/70">{t.linesIntro}</p>
+      <ul class="bg-white rounded-lg shadow-sm divide-y divide-gray-100">
+        {lines.map(i => (
+          <li class="px-4 py-3 sm:flex sm:items-center sm:justify-between sm:gap-4">
+            <div>
+              <p class="font-semibold">{i.name}{i.also && ` (${i.also})`}</p>
+              <p class={i.note ? 'text-sm font-medium text-red-700' : 'text-sm text-dark/70'}>{i.when}</p>
+            </div>
+            <div class="mt-1 sm:mt-0 sm:text-right shrink-0">
+              <a href={`tel:+${i.phone.replace(/\D/g, '')}`} class="text-primary text-lg font-semibold hover:underline">{i.phone}</a>
+              {i.online && <a href={i.online} target="_blank" rel="noopener noreferrer" class="block text-sm text-primary underline">{t.onlineClaim}</a>}
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-2 text-xs text-dark/60">{t.linesChecked}{checked}</p>
+    </section>
+
+    <section id="links" class="scroll-mt-24">
+      <h2 class={h2}>{t.linksTitle}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {t.links.map(l => (
+          <a href={url(l.href)} class="block bg-white rounded-lg shadow-sm p-4 hover:shadow-md transition-shadow">
+            <span class="block font-semibold text-primary">{l.title} →</span>
+            <span class="block text-sm mt-1">{l.text}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2 class={h2}>{t.followTitle}</h2>
+      <div class="bg-white rounded-lg shadow-sm p-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-center">
+          <div>
+            <img src="/brand/channels-qr.jpg" alt={t.channels} class="mx-auto h-56 w-auto" />
+            <p class="mt-2 text-sm">{t.channels}</p>
+          </div>
+          <div>
+            <img src="/brand/wechat-oa-qr.jpg" alt={t.official} class="mx-auto h-56 w-auto" />
+            <p class="mt-2 text-sm">{t.official}</p>
+          </div>
+        </div>
+        <p class="mt-4 text-center text-sm text-dark/70">{t.scan}</p>
+      </div>
+    </section>
+
+    <p class="text-xs text-dark/60">{t.disclaimer}</p>
+  </div>
+</BaseLayout>

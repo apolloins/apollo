@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactLead from './ContactLead.astro';
+import { quote as zh } from '../lib/quote/zh';
+import { quote as zhHant } from '../lib/quote/zh-hant';
+
+// A checklist only. No form here: the site collects no personal data.
+interface Props { lang: 'zh' | 'zh-hant' }
+const { lang } = Astro.props;
+const t = lang === 'zh-hant' ? zhHant : zh;
+---
+
+<BaseLayout title={t.title} description={t.description} lang={lang} langs={['zh', 'zh-hant']}>
+  <section class="bg-gradient-to-r from-primary to-accent text-white py-8 md:py-12">
+    <div class="container max-w-3xl">
+      <h1 class="text-2xl md:text-3xl lg:text-4xl">{t.title}</h1>
+      <p class="mt-2 opacity-90">{t.subtitle}</p>
+    </div>
+  </section>
+
+  <div class="container max-w-3xl py-6 space-y-10">
+    <div>
+      <p class="mb-4">{t.intro}</p>
+      <nav class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-center text-sm font-medium">
+        {t.groups.map(g => <a href={`#${g.id}`} class="bg-white rounded-md shadow-sm px-2 py-3 text-primary">{g.title}</a>)}
+        <a href="#contact" class="bg-secondary rounded-md shadow-sm px-2 py-3 text-dark">(438) 900-6688</a>
+      </nav>
+    </div>
+
+    {t.groups.map(g => (
+      <section id={g.id} class="scroll-mt-24">
+        <h2 class="text-xl md:text-2xl lg:text-2xl mb-2">{g.title}</h2>
+        <p class="mb-3 text-dark/70">{g.note}</p>
+        <div class="bg-white rounded-lg shadow-sm p-5 space-y-5">
+          {g.sections.map(s => (
+            <div>
+              {s.title && <h3 class="text-base md:text-lg lg:text-lg text-primary mb-2">{s.title}</h3>}
+              <ul class="list-disc ml-5 space-y-2">{s.items.map(item => <li>{item}</li>)}</ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <ContactLead title={t.sendTitle} aiLabel={t.aiLabel} aiText={t.aiText} emailLabel={t.emailLabel} emailText={t.emailText} wechatText={t.wechatText}>
+      <p class="text-sm text-dark/70">{t.noForm}</p>
+    </ContactLead>
+
+    <p><a href={`/${lang}/guide`} class="text-primary hover:underline">{t.guideLink} →</a></p>
+    <p class="text-xs text-dark/60">{t.disclaimer}</p>
+  </div>
+</BaseLayout>

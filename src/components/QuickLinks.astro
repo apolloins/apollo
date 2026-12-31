@@ -1,6 +1,6 @@
 ---
-// Home-page shortcuts to the two things visitors come back for: the FAQ and
-// the joint accident report guide.
+// Home-page shortcuts to the things visitors come back for: the FAQ, the
+// joint accident report guide and, in Chinese, the quote and client guides.
 interface Props { lang: 'zh' | 'zh-hant' | 'en' | 'fr' }
 const { lang } = Astro.props;
 
@@ -12,7 +12,13 @@ const strings = {
     faqCta: '查看问答',
     constatTitle: '事故联合报告单 · 中文对照',
     constatText: '出了事故？用手机逐栏对照法语表格的中文意思，并查看现场该做什么。建议提前打印一份放在车上。',
-    constatCta: '打开对照表'
+    constatCta: '打开对照表',
+    guideTitle: '新客户须知',
+    guideText: '怎么联系我们、哪些变化要先告诉我们、各保险公司的理赔电话。',
+    guideCta: '查看须知',
+    quoteTitle: '报价需要准备什么',
+    quoteText: '车险、房屋险、公寓险、租客险、商业保险的资料清单。',
+    quoteCta: '查看清单'
   },
   'zh-hant': {
     heading: '常用工具',
@@ -21,7 +27,13 @@ const strings = {
     faqCta: '查看問答',
     constatTitle: '事故聯合報告單 · 中文對照',
     constatText: '出了事故？用手機逐欄對照法語表格的中文意思，並查看現場該做什麼。建議提前打印一份放在車上。',
-    constatCta: '打開對照表'
+    constatCta: '打開對照表',
+    guideTitle: '新客戶須知',
+    guideText: '怎麼聯絡我們、哪些變化要先告訴我們、各保險公司的理賠電話。',
+    guideCta: '查看須知',
+    quoteTitle: '報價需要準備什麼',
+    quoteText: '車險、房屋險、公寓險、租客險、商業保險的資料清單。',
+    quoteCta: '查看清單'
   },
   en: {
     heading: 'Handy Resources',
@@ -45,7 +57,12 @@ const strings = {
 const t = strings[lang];
 const cards = [
   { href: `/${lang}/constat`, title: t.constatTitle, text: t.constatText, cta: t.constatCta },
-  { href: `/${lang}/faq`, title: t.faqTitle, text: t.faqText, cta: t.faqCta }
+  { href: `/${lang}/faq`, title: t.faqTitle, text: t.faqText, cta: t.faqCta },
+  // The guide and quote pages exist in Chinese only
+  ...('guideTitle' in t ? [
+    { href: `/${lang}/quote`, title: t.quoteTitle, text: t.quoteText, cta: t.quoteCta },
+    { href: `/${lang}/guide`, title: t.guideTitle, text: t.guideText, cta: t.guideCta }
+  ] : [])
 ];
 ---
 

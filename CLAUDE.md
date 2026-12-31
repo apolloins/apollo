@@ -99,6 +99,14 @@ A phone-first guide to the Quebec joint accident report (Constat amiable, GAA 20
 - French labels must stay exactly as printed on the official form; `public/documents/constat-amiable-2023-cn.pdf` is the printable reference translation and the two must agree. The scene steps mirror the FAQ item `minor-accident-first-steps`.
 - Wording is reference material, not advice. Do not add insurance facts that are not on the official form, in the reference PDF or in the FAQ.
 
+### Client guide and quote checklist (`/zh/guide`, `/zh/quote`, also `zh-hant`)
+
+Chinese only (no en/fr): the pages pass `langs` to `BaseLayout`, so the other flags lead to that language's home page and no hreflang is emitted for them.
+
+- Content: `src/lib/guide/zh.ts` and `src/lib/quote/zh.ts`, from the staff reply templates in `../knowledge/replies/` and the intake schemas; when one side changes, check the other. Rendering: `GuidePage.astro`, `QuotePage.astro`, `ContactLead.astro` (AI line and info@ first). QR images: `public/brand/`.
+- `scripts/build-hant.sh` generates `zh-hant.ts` and `src/lib/insurers.json`. Run it after a change to `zh.ts` or to `../knowledge/insurers.json`, the one checked list of claims lines; never edit a number here. A line's `note` (when it answers) is always shown; the build fails if a line that is not 24/7 has none.
+- No form and no request to enter personal data on the site.
+
 ### Contact form
 
 The contact form (`src/pages/{lang}/contact.astro`) submits via `fetch` to `/.netlify/functions/submit-contact`, handled by `netlify/functions/submit-contact.js`. That function:
@@ -117,7 +125,9 @@ Logo (redrawn 2026-10-09 from a reference image supplied by Jacques): a plain su
 
 `netlify.toml` builds with `npm run build`, publishes `dist/`, and points Netlify Functions at `netlify/functions/`. Unknown URLs get `dist/404.html` (there is no catch-all redirect; the site has no client-side routing). `netlify.toml` defines the short links `/shigu` and `/constat` → `/zh/constat`, and `/faq` → `/zh/faq`; they are meant for print and QR codes, so keep them working. `@astrojs/sitemap` writes `sitemap-index.xml` (language pages only), referenced from `public/robots.txt`.
 
-**Publishing** (decided 2026-10-08): finished changes are merged straight into `main` and pushed, which deploys them; Jacques reviews the live version afterwards. Do not wait for confirmation, but always tell the user what went live and list any wording that is new or uncertain so it can be reviewed. `astro.config.mjs` allows dev-server hosts `appolo.smartcubes.uk` and `apolloins.ca`.
+**One push for several changes** (2026-12-31): every push to `main` that deploys costs 15 Netlify credits of the month's allowance (300 on the Free plan, about 20 deploys; used up on 2026-12-31, `../docs/issues.md`). Commit as often as useful, push once when the set is complete; never push only to look at a page: check it on a local build. A push also takes along the local commits of other sessions in this checkout: look at `git log origin/main..` first.
+
+**Publishing** (decided 2026-10-08): finished changes are merged straight into `main` and pushed (see above), which deploys them; Jacques reviews the live version afterwards. Do not wait for confirmation, but always tell the user what went live and list any wording that is new or uncertain so it can be reviewed. `astro.config.mjs` allows dev-server hosts `appolo.smartcubes.uk` and `apolloins.ca`.
 
 Netlify (hosting) is managed under the `info@apolloins.ca` account: site `superb-caramel-0ef0d0`, serving `www.apolloins.ca`, auto-deploying from `apolloins/apollo` `main`. The site env vars `RESEND_API_KEY`, `ADMIN_EMAIL` and `FROM_EMAIL` live only in Netlify. Cloudflare (DNS + proxy) and Resend are under the same account; Resend sends from the verified domain `apolloins.ca` (DNS records `resend._domainkey`, `send`, `rsend`, `_dmarc` in Cloudflare), so the sender must be `@apolloins.ca`, not the former `@notifications.apolloins.ca`. The site was moved from the old Netlify account (`apolloassurance@gmail.com`, site `apolloassurance`) on 2026-10-06; the old site is kept, without a domain, as a fallback. API tokens are kept locally outside the repo (git-ignored `.secret` / `.env`), never committed.
 

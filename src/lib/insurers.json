@@ -1,0 +1,90 @@
+[
+  {
+    "key": "intact",
+    "name": "Intact",
+    "also": "",
+    "phone": "1-866-464-2424",
+    "hours": "24/7",
+    "note": "",
+    "online": "https://www.intact.ca/fr/assurance-particuliers/reclamations",
+    "checked": "2026-12-31",
+    "noteHant": ""
+  },
+  {
+    "key": "economical",
+    "name": "Economical",
+    "also": "Definity",
+    "phone": "1-888-875-8088",
+    "hours": "24/7",
+    "note": "",
+    "online": "",
+    "checked": "2026-12-31",
+    "noteHant": ""
+  },
+  {
+    "key": "beneva",
+    "name": "Beneva",
+    "also": "",
+    "phone": "1-855-747-7711",
+    "hours": "24/7",
+    "note": "",
+    "online": "https://www.beneva.ca/fr/reclamations",
+    "checked": "2026-12-31",
+    "noteHant": ""
+  },
+  {
+    "key": "unique",
+    "name": "L'Unique",
+    "also": "",
+    "phone": "1-800-463-4800",
+    "hours": "24/7",
+    "note": "",
+    "online": "https://www.lunique.qc.ca/faire-reclamation",
+    "checked": "2026-12-31",
+    "noteHant": ""
+  },
+  {
+    "key": "aviva",
+    "name": "Aviva",
+    "also": "",
+    "phone": "1-866-692-8482",
+    "hours": "24/7",
+    "note": "",
+    "online": "https://www.aviva.ca/claims/submit-claim?lang=fr",
+    "checked": "2026-12-31",
+    "noteHant": ""
+  },
+  {
+    "key": "promutuel",
+    "name": "Promutuel",
+    "also": "",
+    "phone": "1-888-590-2433",
+    "hours": "outside office hours only",
+    "note": "只在下班时间接听；办公时间请先联系您的保险经纪",
+    "online": "https://www.promutuelassurance.ca/fr/reclamation",
+    "checked": "2026-12-31",
+    "noteHant": "只在下班時間接聽；辦公時間請先聯絡您的保險經紀"
+  },
+  {
+    "key": "optimum",
+    "name": "Optimum",
+    "also": "",
+    "phone": "1-800-361-7653",
+    "hours": "24/7; in office hours the insurer asks to call the broker first",
+    "note": "24 小时；办公时间请先联系您的保险经纪",
+    "online": "https://www.optimum-general.com/fr/ressources-pour-assures/en-cas-de-sinistre",
+    "checked": "2026-12-31",
+    "noteHant": "24 小時；辦公時間請先聯絡您的保險經紀"
+  },
+  {
+    "key": "wawanesa",
+    "name": "Wawanesa",
+    "also": "",
+    "phone": "1-844-929-2637",
+    "hours": "24/7",
+    "note": "",
+    "online": "https://www.wawanesa.com/canada/claims/submit-a-claim?language_id=102",
+    "checked": "2026-12-31",
+    "noteHant": ""
+  }
+]

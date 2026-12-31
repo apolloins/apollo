@@ -11,6 +11,9 @@ export interface Props {
   lang: 'zh' | 'zh-hant' | 'en' | 'fr';
   // Share-card image, as a site-relative path
   image?: string;
+  // Languages this page exists in (default: all four). For the others the
+  // flags lead to that language's home page and no hreflang is emitted.
+  langs?: ('zh' | 'zh-hant' | 'en' | 'fr')[];
 }
 
 // Destructure props with defaults
@@ -18,7 +21,8 @@ const {
   title, 
   description = "阿波罗保险公司 - 专业的房屋、汽车和商业保险服务", 
   lang = "zh",
-  image = "/apple-touch-icon.png"
+  image = "/apple-touch-icon.png",
+  langs = ["zh", "zh-hant", "en", "fr"]
 } = Astro.props;
 
 // Language mapping for UI elements
@@ -107,15 +111,15 @@ const currentPath = Astro.url.pathname;
 // Flags (public/flags, from the MIT-licensed flag-icons package): Traditional
 // Chinese deliberately uses the Hong Kong flag.
 const localePrefix = /^\/(zh-hant|zh|en|fr)(?=\/|$)/;
-const languages = [
+const languages = ([
   { code: 'zh', label: '简体中文', flag: '/flags/cn.svg' },
   { code: 'zh-hant', label: '繁體中文', flag: '/flags/hk.svg' },
   { code: 'en', label: 'English', flag: '/flags/gb.svg' },
   { code: 'fr', label: 'Français', flag: '/flags/fr.svg' }
-].map(l => ({
+] as const).map(l => ({
   ...l,
   // Pages outside the language trees (e.g. 404) link to each home page instead.
-  path: localePrefix.test(currentPath) ? currentPath.replace(localePrefix, `/${l.code}`) : `/${l.code}`
+  path: localePrefix.test(currentPath) && langs.includes(l.code) ? currentPath.replace(localePrefix, `/${l.code}`) : `/${l.code}`
 }));
 
 // Absolute URLs for the canonical link, hreflang alternates and share cards
@@ -140,7 +144,7 @@ const zhT = (hans: string, hant: string) => (lang === 'zh-hant' ? hant : hans);
     <meta name="generator" content={Astro.generator} />
     <title>{title} | {siteName}</title>
     <link rel="canonical" href={absolute(currentPath)} />
-    {isLocalized && languages.map(l => <link rel="alternate" hreflang={hreflang(l.code)} href={absolute(l.path)} />)}
+    {isLocalized && languages.filter(l => langs.includes(l.code)).map(l => <link rel="alternate" hreflang={hreflang(l.code)} href={absolute(l.path)} />)}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={title} />

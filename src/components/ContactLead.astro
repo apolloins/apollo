@@ -1,0 +1,23 @@
+---
+// Contact box of the guide and quote pages: the AI line and info@ first
+// (root CLAUDE.md, public content).
+interface Props { title: string; aiLabel: string; aiText: string; emailLabel: string; emailText?: string; wechatText: string }
+const { title, aiLabel, aiText, emailLabel, emailText, wechatText } = Astro.props;
+---
+
+<section id="contact" class="scroll-mt-24">
+  <h2 class="text-xl md:text-2xl lg:text-2xl mb-4">{title}</h2>
+  <div class="bg-white rounded-lg shadow-sm p-5 border-l-4 border-secondary space-y-4">
+    <div>
+      <p class="font-semibold mb-2">{aiLabel}</p>
+      <a href="tel:+14389006688" class="btn-secondary text-lg text-center w-full sm:w-auto">(438) 900-6688</a>
+      <p class="mt-2 text-sm text-dark/70">{aiText}</p>
+    </div>
+    <div>
+      <p><span class="font-semibold">{emailLabel}</span> <a href="mailto:info@apolloins.ca" class="text-primary underline">info@apolloins.ca</a></p>
+      {emailText && <p class="mt-1 text-sm text-dark/70">{emailText}</p>}
+    </div>
+    <p>{wechatText}</p>
+    <slot />
+  </div>
+</section>
