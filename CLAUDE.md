@@ -94,6 +94,8 @@ draft: false              # true hides the item everywhere
 A phone-first guide to the Quebec joint accident report (Constat amiable, GAA 2023 form): what to do at the scene and what each field of the French form means. It is the target of the `/shigu` short link and of printed QR codes.
 
 - Content: `src/lib/constat/{zh,zh-hant,en,fr}.ts` (`zh-hant` generated from `zh` with OpenCC, then hand-fixed); links and types in `src/lib/constat/index.ts`; rendering in `src/components/ConstatGuide.astro`. Keep the page static and light (no scripts, no external resources): it is read at the roadside.
+- The official form (paper and online) has **no signature field**: never write that anybody signs it (mkt-14, 2026-12-31).
+- The PDF is built from `documents-src/constat-amiable-2023-cn.typ` with `documents-src/build.sh` (Typst through nix; source rebuilt 2026-12-31, the original was lost).
 - French labels must stay exactly as printed on the official form; `public/documents/constat-amiable-2023-cn.pdf` is the printable reference translation and the two must agree. The scene steps mirror the FAQ item `minor-accident-first-steps`.
 - Wording is reference material, not advice. Do not add insurance facts that are not on the official form, in the reference PDF or in the FAQ.
 

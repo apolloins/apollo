@@ -124,8 +124,8 @@ export const constat = {
 
   tipsTitle: 'Tips from Apollo Assurance Inc.',
   tips: [
-    'Each vehicle involved needs its own report, and the information on both forms should match.',
-    'Completing and signing the form only identifies the parties involved; it is not an admission of liability.',
+    'Each vehicle involved needs its own report.',
+    'The form has no signature field, so there is nothing to sign. It only records who was involved and what happened; filling it in is not an admission of liability.',
     'If the other driver refuses to fill it in, you can still complete your own copy and record what happened truthfully.',
     'Once completed, send us a photo or scan of the form as soon as you can, so we can help you follow up with the insurer’s claims adjuster.',
     'If the accident happens outside business hours, contact us by text message or WeChat as soon as possible and send a copy of the report.'

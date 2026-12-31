@@ -10,7 +10,7 @@ const claimSteps = [
   {
     step: 1,
     title: '事故现场处理',
-    description: '如有人员受伤，请立即拨打911。随后请与对方共同填写事故处理单（Constat Amiable / 事故联合报告），并各自签字确认。签字仅用于确认事故双方身份及经过，并不代表承认责任。',
+    description: '如有人员受伤，请立即拨打911。没有人受伤的话，请与对方填写事故处理单（Constat Amiable / 事故联合报告）。表格没有签字栏，不需要签字；填写只用于记录双方信息和事故经过，不代表承认责任。',
     icon: 'M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z'
   },
   {
@@ -133,12 +133,12 @@ const apolloSupport = [
         <p class="mb-4">事故处理单目前仅提供英语和法语的官方在线版本，您也可以下载法语原版空白表格，或对照中文参考翻译版填写。</p>
         <a href={`/${lang}/constat`} class="btn-secondary text-center block mb-3">手机版逐栏对照表</a>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <a href="https://infoassurance.ca/en/joint-report" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">在线填写（英语版）</a>
+          <a href="https://gaa.qc.ca/en/joint-report/" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">在线填写（英语版）</a>
           <a href="https://gaa.qc.ca/media/140522/gaa-formulaire-constat-amiable-2023-fra-web.pdf" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">下载法语原版（PDF）</a>
-          <a href="https://infoassurance.ca/constat-amiable/" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">在线填写（法语版）</a>
+          <a href="https://gaa.qc.ca/constat-amiable/" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">在线填写（法语版）</a>
           <a href="/documents/constat-amiable-2023-cn.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary text-center">下载中文参考翻译版（PDF）</a>
         </div>
-        <p class="mt-4 text-sm text-dark/70">中文参考翻译版仅供对照参考，如与法语原文有出入，以官方法语原文为准。填写并签署事故处理单不代表承认事故责任。</p>
+        <p class="mt-4 text-sm text-dark/70">中文参考翻译版仅供对照参考，如与法语原文有出入，以官方法语原文为准。填写事故处理单不代表承认事故责任。</p>
       </div>
     </div>
   </section>

@@ -102,8 +102,8 @@ export const constat = {
 
   tipsTitle: 'Conseils d’Assurance Apollo Inc.',
   tips: [
-    'Chaque véhicule impliqué doit avoir son propre constat, et les renseignements des deux formulaires doivent concorder.',
-    'Remplir et signer le formulaire sert uniquement à identifier les parties en cause; ce n’est pas une reconnaissance de responsabilité.',
+    'Chaque véhicule impliqué doit avoir son propre constat.',
+    'Le formulaire ne comporte pas de signature : il n’y a rien à signer. Il sert à identifier les parties et à décrire les faits; le remplir n’est pas une reconnaissance de responsabilité.',
     'Si l’autre conducteur refuse de le remplir, vous pouvez tout de même remplir votre exemplaire et y consigner les faits tels qu’ils se sont produits.',
     'Une fois le formulaire rempli, envoyez-nous-en une photo ou une copie numérisée dès que possible, afin que nous puissions vous aider dans le suivi auprès de l’expert en sinistre de l’assureur.',
     'Si l’accident survient en dehors des heures d’ouverture, communiquez avec nous par texto ou WeChat dès que possible et envoyez une copie du constat.'

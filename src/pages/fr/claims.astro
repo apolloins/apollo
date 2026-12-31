@@ -10,7 +10,7 @@ const claimSteps = [
   {
     step: 1,
     title: 'Sur les lieux de l\'accident',
-    description: 'Si quelqu\'un est blessé, appelez immédiatement le 911. Remplissez ensuite un constat amiable avec l\'autre conducteur et signez-le chacun de votre côté. La signature sert uniquement à confirmer l\'identité des parties et le déroulement des faits — elle ne constitue pas une reconnaissance de responsabilité.',
+    description: 'Si quelqu\'un est blessé, appelez immédiatement le 911. Si personne n\'est blessé, remplissez un constat amiable avec l\'autre conducteur. Le formulaire ne comporte pas de signature; il sert à identifier les parties et à décrire les faits, et ne constitue pas une reconnaissance de responsabilité.',
     icon: 'M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z'
   },
   {
@@ -133,12 +133,12 @@ const apolloSupport = [
         <p class="mb-4">Le formulaire officiel en ligne n'est actuellement disponible qu'en anglais et en français. Vous pouvez aussi télécharger le formulaire original vierge en français, ou vous référer à la traduction de référence en chinois.</p>
         <a href={`/${lang}/constat`} class="btn-secondary text-center block mb-3">Guide du formulaire pour téléphone</a>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <a href="https://infoassurance.ca/en/joint-report" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">Remplir en ligne (anglais)</a>
+          <a href="https://gaa.qc.ca/en/joint-report/" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">Remplir en ligne (anglais)</a>
           <a href="https://gaa.qc.ca/media/140522/gaa-formulaire-constat-amiable-2023-fra-web.pdf" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">Télécharger le formulaire officiel (français, PDF)</a>
-          <a href="https://infoassurance.ca/constat-amiable/" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">Remplir en ligne (français)</a>
+          <a href="https://gaa.qc.ca/constat-amiable/" target="_blank" rel="noopener noreferrer" class="btn bg-light text-dark border border-gray-300 hover:bg-gray-100 text-center">Remplir en ligne (français)</a>
           <a href="/documents/constat-amiable-2023-cn.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary text-center">Télécharger la traduction de référence (chinois, PDF)</a>
         </div>
-        <p class="mt-4 text-sm text-dark/70">La traduction de référence en chinois est fournie à titre indicatif seulement; en cas de divergence avec le texte français officiel, ce dernier prévaut. Remplir et signer le constat amiable ne constitue pas une reconnaissance de responsabilité.</p>
+        <p class="mt-4 text-sm text-dark/70">La traduction de référence en chinois est fournie à titre indicatif seulement; en cas de divergence avec le texte français officiel, ce dernier prévaut. Remplir le constat amiable ne constitue pas une reconnaissance de responsabilité.</p>
       </div>
     </div>
   </section>

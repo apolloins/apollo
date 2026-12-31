@@ -15,8 +15,8 @@ export const getConstat = (lang: Lang) => content[lang];
 
 // External resources shared by all languages
 export const constatLinks = {
-  onlineFr: 'https://infoassurance.ca/constat-amiable/',
-  onlineEn: 'https://infoassurance.ca/en/joint-report',
+  onlineFr: 'https://gaa.qc.ca/constat-amiable/',
+  onlineEn: 'https://gaa.qc.ca/en/joint-report/',
   blankFr: 'https://gaa.qc.ca/media/140522/gaa-formulaire-constat-amiable-2023-fra-web.pdf',
   referenceCn: '/documents/constat-amiable-2023-cn.pdf',
   phone: '+15146015585'
