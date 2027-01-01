@@ -144,6 +144,18 @@ L'assureur paie en général le coût des réparations moins la franchise. La fr
 
 <p><strong>Choix :</strong><br>
 Le montant à choisir dépend de votre situation. Consultez un courtier certifié.</p>`
+      },
+      {
+        question: "Qui est responsable d'une collision sur une chaussée glacée?",
+        answer: `<p>Ce sont les assureurs qui déterminent la responsabilité, pas la police. Pour une collision survenue au Québec entre au moins deux véhicules dont tous les propriétaires sont identifiés, ils appliquent un même barème, celui de la Convention d'indemnisation directe établie par le <a href="https://gaa.qc.ca/fr/convention-dindemnisation-directe/en-bref/" target="_blank" rel="noopener noreferrer" class="text-primary underline">Groupement des assureurs automobiles (GAA)</a>.</p>
+
+<ul class="ml-6 space-y-3">
+  <li><strong>Météo et état de la chaussée :</strong> le barème précise que, sauf disposition contraire, il n'est pas tenu compte des conditions atmosphériques, de la visibilité, de la vitesse ni de l'état de la chaussée. Une route glacée n'est donc pas une excuse.</li>
+  <li><strong>Collision arrière dans une même voie :</strong> selon le barème, le conducteur qui heurte par l'arrière le véhicule qui le précède est entièrement responsable. D'autres règles s'appliquent si le véhicule de devant recule ou s'il s'agit d'une collision en chaîne.</li>
+  <li><strong>Code de la route :</strong> l'article 330 du <a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2" target="_blank" rel="noopener noreferrer" class="text-primary underline">Code de la sécurité routière</a> oblige à réduire sa vitesse lorsque la chaussée est glissante ou n'est pas entièrement dégagée; l'article 335 oblige à suivre à une distance prudente et raisonnable, compte tenu de la vitesse, de la circulation, de la météo et de l'état de la chaussée.</li>
+</ul>
+
+<p>Il s'agit de règles générales. La responsabilité dans un accident donné est déterminée par l'assureur après enquête.</p>`
       }
     ]
   },

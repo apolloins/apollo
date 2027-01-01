@@ -144,6 +144,18 @@ The insurance company generally pays the repair cost minus the deductible. The d
 
 <p><strong>Choosing:</strong><br>
 How much to choose depends on your own situation. Ask a licensed broker.</p>`
+      },
+      {
+        question: "Who is at fault in a collision on an icy road?",
+        answer: `<p>Fault is determined by the insurers, not by the police. For a collision in Quebec between two or more vehicles whose owners are all identified, insurers use one common fault chart, found in the Direct Compensation Agreement (Convention d'indemnisation directe) drawn up by the <a href="https://gaa.qc.ca/fr/convention-dindemnisation-directe/en-bref/" target="_blank" rel="noopener noreferrer" class="text-primary underline">Groupement des assureurs automobiles (GAA)</a>.</p>
+
+<ul class="ml-6 space-y-3">
+  <li><strong>Weather and road surface:</strong> the chart states that, unless it provides otherwise, weather, visibility, speed and the condition of the road are not taken into account. An icy road is therefore not an excuse.</li>
+  <li><strong>Rear-end collision in the same lane:</strong> under the chart, the driver who hits the vehicle ahead from behind is fully at fault. Other rules apply when the vehicle ahead is reversing, or in a chain collision.</li>
+  <li><strong>Traffic law:</strong> section 330 of the <a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2" target="_blank" rel="noopener noreferrer" class="text-primary underline">Highway Safety Code</a> requires drivers to slow down when the road is slippery or not completely cleared; section 335 requires a prudent and reasonable following distance, considering speed, traffic, weather and the condition of the road.</li>
+</ul>
+
+<p>These are general rules. Fault in a specific accident is determined by the insurer after its investigation.</p>`
       }
     ]
   },

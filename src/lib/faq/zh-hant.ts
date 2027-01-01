@@ -144,6 +144,18 @@ export const faqGroups = [
 
 <p><strong>選擇：</strong><br>
 選多少，要結合您自己的情況，請諮詢持牌經紀人。</p>`
+      },
+      {
+        question: "路滑撞了車，算誰的責任？",
+        answer: `<p>責任由保險公司認定，不是警察。在魁省發生的、兩輛車以上的碰撞，只要各方車主都能確認，保險公司就按一份全省統一的責任表來定，它在《直接賠償協議》（Convention d'indemnisation directe）裡，由<a href="https://gaa.qc.ca/fr/convention-dindemnisation-directe/en-bref/" target="_blank" rel="noopener noreferrer" class="text-primary underline">魁省汽車保險公司協會（GAA）</a>制定。</p>
+
+<ul class="ml-6 space-y-3">
+  <li><strong>天氣和路面：</strong>責任表寫明，除非另有規定，認定時不考慮天氣、能見度、車速和路面狀況。所以，路面結冰不能當作理由。</li>
+  <li><strong>同一車道追尾：</strong>按責任表，從後面撞上前車的一方，負全部責任。前車在倒車、多車連環相撞等情況，另有規定。</li>
+  <li><strong>交通法規：</strong><a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2" target="_blank" rel="noopener noreferrer" class="text-primary underline">《道路安全法》</a>第330條要求，路面濕滑或積雪沒有清完時，必須減速；第335條要求，跟車要按車速、車流、天氣和路面狀況，保持謹慎、合理的距離。</li>
+</ul>
+
+<p>以上是一般規則，具體事故的責任，由保險公司調查後認定。</p>`
       }
     ]
   },
